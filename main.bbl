@@ -1,0 +1,3783 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{itu_y2060_2012}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=8094c989a7510d6ea0c99a49dd047074}{%
+           family={{Unión Internacional de Telecomunicaciones}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Unión Internacional de Telecomunicaciones (UIT)}%
+      }
+      \list{location}{1}{%
+        {Ginebra, Suiza}%
+      }
+      \strng{namehash}{8094c989a7510d6ea0c99a49dd047074}
+      \strng{fullhash}{8094c989a7510d6ea0c99a49dd047074}
+      \strng{fullhashraw}{8094c989a7510d6ea0c99a49dd047074}
+      \strng{bibnamehash}{8094c989a7510d6ea0c99a49dd047074}
+      \strng{authorbibnamehash}{8094c989a7510d6ea0c99a49dd047074}
+      \strng{authornamehash}{8094c989a7510d6ea0c99a49dd047074}
+      \strng{authorfullhash}{8094c989a7510d6ea0c99a49dd047074}
+      \strng{authorfullhashraw}{8094c989a7510d6ea0c99a49dd047074}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{month}{6}
+      \field{note}{Aprobada el 15 de junio de 2012; versión en español publicada en 2014. Renumerada como Recomendación UIT-T Y.4000 el 5 de febrero de 2016, sin modificaciones}
+      \field{number}{Y.2060}
+      \field{title}{Descripción general de {Internet} de los objetos}
+      \field{type}{Recomendación {UIT-T}}
+      \field{year}{2012}
+      \verb{urlraw}
+      \verb https://www.itu.int/rec/T-REC-Y.2060-201206-I
+      \endverb
+      \verb{url}
+      \verb https://www.itu.int/rec/T-REC-Y.2060-201206-I
+      \endverb
+    \endentry
+    \entry{iotanalytics_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f08be59af1edb235f14afd150401e7e7}{%
+           family={Sinha},
+           familyi={S\bibinitperiod},
+           given={Satyajit},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IoT Analytics}%
+      }
+      \strng{namehash}{f08be59af1edb235f14afd150401e7e7}
+      \strng{fullhash}{f08be59af1edb235f14afd150401e7e7}
+      \strng{fullhashraw}{f08be59af1edb235f14afd150401e7e7}
+      \strng{bibnamehash}{f08be59af1edb235f14afd150401e7e7}
+      \strng{authorbibnamehash}{f08be59af1edb235f14afd150401e7e7}
+      \strng{authornamehash}{f08be59af1edb235f14afd150401e7e7}
+      \strng{authorfullhash}{f08be59af1edb235f14afd150401e7e7}
+      \strng{authorfullhashraw}{f08be59af1edb235f14afd150401e7e7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{{IoT Analytics}}
+      \field{langid}{english}
+      \field{month}{10}
+      \field{note}{Accedido: 20 de octubre de 2026}
+      \field{title}{State of {IoT} 2025: Number of connected {IoT} devices growing 14\,\% to 21.1 billion globally}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://iot-analytics.com/number-connected-iot-devices/
+      \endverb
+      \verb{url}
+      \verb https://iot-analytics.com/number-connected-iot-devices/
+      \endverb
+    \endentry
+    \entry{itu_r_sm2423_2018}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=7ddfb261130d2af8916054bd686f0614}{%
+           family={{International Telecommunication Union}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Telecommunication Union (ITU)}%
+      }
+      \list{location}{1}{%
+        {Geneva, Switzerland}%
+      }
+      \strng{namehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \strng{bibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorbibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authornamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{number}{SM.2423-0}
+      \field{title}{{Technical and operational aspects of low-power wide-area networks for machine-type communication and Internet of Things in frequency ranges harmonised for SRD operation}}
+      \field{type}{{Report ITU-R}}
+      \field{year}{2018}
+    \endentry
+    \entry{jouhari2023survey}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=702267dc80ffe1f5c855447c2756323c}{%
+           family={Jouhari},
+           familyi={J\bibinitperiod},
+           given={Mohammed},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6e4eb16650be2c37a9c544d59588ab3f}{%
+           family={Saeed},
+           familyi={S\bibinitperiod},
+           given={Nasir},
+           giveni={N\bibinitperiod}}}%
+        {{hash=9dd06c669846e8464a7281f3aa52c031}{%
+           family={Alouini},
+           familyi={A\bibinitperiod},
+           given={Mohamed-Slim},
+           giveni={M\bibinithyphendelim S\bibinitperiod}}}%
+        {{hash=dda94b4178dfbabc433d1eed4be3ee76}{%
+           family={Amhoud},
+           familyi={A\bibinitperiod},
+           given={El\bibnamedelima Mehdi},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{503945769e9ee982b45002c05ee9fa57}
+      \strng{fullhash}{00790b3899a35773adc176cf8a76502d}
+      \strng{fullhashraw}{00790b3899a35773adc176cf8a76502d}
+      \strng{bibnamehash}{00790b3899a35773adc176cf8a76502d}
+      \strng{authorbibnamehash}{00790b3899a35773adc176cf8a76502d}
+      \strng{authornamehash}{503945769e9ee982b45002c05ee9fa57}
+      \strng{authorfullhash}{00790b3899a35773adc176cf8a76502d}
+      \strng{authorfullhashraw}{00790b3899a35773adc176cf8a76502d}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{langid}{english}
+      \field{number}{3}
+      \field{title}{A Survey on Scalable {LoRaWAN} for Massive {IoT}: Recent Advances, Potentials, and Challenges}
+      \field{volume}{25}
+      \field{year}{2023}
+      \field{pages}{1841\bibrangedash 1876}
+      \range{pages}{36}
+      \verb{doi}
+      \verb 10.1109/COMST.2023.3274934
+      \endverb
+    \endentry
+    \entry{omdia_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f00743e01013a4c5d55e4279aad55ccb}{%
+           family={{Omdia}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Informa Tech / PRNewswire}%
+      }
+      \strng{namehash}{f00743e01013a4c5d55e4279aad55ccb}
+      \strng{fullhash}{f00743e01013a4c5d55e4279aad55ccb}
+      \strng{fullhashraw}{f00743e01013a4c5d55e4279aad55ccb}
+      \strng{bibnamehash}{f00743e01013a4c5d55e4279aad55ccb}
+      \strng{authorbibnamehash}{f00743e01013a4c5d55e4279aad55ccb}
+      \strng{authornamehash}{f00743e01013a4c5d55e4279aad55ccb}
+      \strng{authorfullhash}{f00743e01013a4c5d55e4279aad55ccb}
+      \strng{authorfullhashraw}{f00743e01013a4c5d55e4279aad55ccb}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Informa Tech / PRNewswire}
+      \field{langid}{english}
+      \field{month}{6}
+      \field{note}{Accedido: 20 de octubre de 2026}
+      \field{title}{Omdia predicts {NB-IoT} and {LoRaWAN} to drive {LPWAN} connections beyond 3.5 billion by 2030}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://omdia.tech.informa.com/pr/2024/jun/omdia-predicts-nb-iot-and-lorawan-to-drive-lpwan-connections-beyond-3point5-billion-by-2030
+      \endverb
+      \verb{url}
+      \verb https://omdia.tech.informa.com/pr/2024/jun/omdia-predicts-nb-iot-and-lorawan-to-drive-lpwan-connections-beyond-3point5-billion-by-2030
+      \endverb
+    \endentry
+    \entry{rcr_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=5da84f9e79305e10a5530d9b163ec28f}{%
+           family={Blackman},
+           familyi={B\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {RCR Wireless News}%
+      }
+      \strng{namehash}{5da84f9e79305e10a5530d9b163ec28f}
+      \strng{fullhash}{5da84f9e79305e10a5530d9b163ec28f}
+      \strng{fullhashraw}{5da84f9e79305e10a5530d9b163ec28f}
+      \strng{bibnamehash}{5da84f9e79305e10a5530d9b163ec28f}
+      \strng{authorbibnamehash}{5da84f9e79305e10a5530d9b163ec28f}
+      \strng{authornamehash}{5da84f9e79305e10a5530d9b163ec28f}
+      \strng{authorfullhash}{5da84f9e79305e10a5530d9b163ec28f}
+      \strng{authorfullhashraw}{5da84f9e79305e10a5530d9b163ec28f}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{{RCR Wireless News}}
+      \field{langid}{english}
+      \field{month}{6}
+      \field{note}{Accedido: 20 de octubre de 2026}
+      \field{title}{{NB-IoT} and {LoRa} crowned kings of {IoT} -- to hit 3.5bn connections by 2030}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.rcrwireless.com/20240619/internet-of-things/nb-iot-and-lorawan-crowned-the-kings-of-long-range-iot-to-double-connections-to-3-5bn-in-five-years
+      \endverb
+      \verb{url}
+      \verb https://www.rcrwireless.com/20240619/internet-of-things/nb-iot-and-lorawan-crowned-the-kings-of-long-range-iot-to-double-connections-to-3-5bn-in-five-years
+      \endverb
+    \endentry
+    \entry{loraalliance_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=728f43e4074fb1df6b47be77a15f9604}{%
+           family={{LoRa Alliance}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {LoRa Alliance}%
+      }
+      \strng{namehash}{728f43e4074fb1df6b47be77a15f9604}
+      \strng{fullhash}{728f43e4074fb1df6b47be77a15f9604}
+      \strng{fullhashraw}{728f43e4074fb1df6b47be77a15f9604}
+      \strng{bibnamehash}{728f43e4074fb1df6b47be77a15f9604}
+      \strng{authorbibnamehash}{728f43e4074fb1df6b47be77a15f9604}
+      \strng{authornamehash}{728f43e4074fb1df6b47be77a15f9604}
+      \strng{authorfullhash}{728f43e4074fb1df6b47be77a15f9604}
+      \strng{authorfullhashraw}{728f43e4074fb1df6b47be77a15f9604}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{LoRa Alliance}
+      \field{langid}{english}
+      \field{month}{2}
+      \field{note}{Comunicado de prensa sobre el informe \emph{2025 End of Year Report}. Accedido: 20 de octubre de 2026}
+      \field{title}{{LoRaWAN}{®} Enters Its Next Growth Phase as Massive {IoT} Scales Globally}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://lora-alliance.org/lora-alliance-press-release/lorawan-enters-its-next-growth-phase-as-massive-iot-scales-globally/
+      \endverb
+      \verb{url}
+      \verb https://lora-alliance.org/lora-alliance-press-release/lorawan-enters-its-next-growth-phase-as-massive-iot-scales-globally/
+      \endverb
+    \endentry
+    \entry{ITU_Y4480_2021}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=7ddfb261130d2af8916054bd686f0614}{%
+           family={{International Telecommunication Union}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Telecommunication Union (ITU)}%
+      }
+      \list{location}{1}{%
+        {Geneva, Switzerland}%
+      }
+      \strng{namehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \strng{bibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorbibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authornamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{11}
+      \field{note}{Approved November 29, 2021. Series Y: Global Information Infrastructure, Internet Protocol Aspects and Next-Generation Networks}
+      \field{number}{Y.4480}
+      \field{title}{{Low power protocol for wide area wireless networks}}
+      \field{type}{{ITU-T Recommendation}}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=14818
+      \endverb
+      \verb{url}
+      \verb https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=14818
+      \endverb
+    \endentry
+    \entry{loraalliancerp002104}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=54e4c69a3acf837dbb7338a84c4d480f}{%
+           family={{LoRa Alliance Technical Committee}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {LoRa Alliance, Inc.}%
+      }
+      \strng{namehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{bibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorbibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authornamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{annotation}{Released. 101 pp. Disponible en: https://resources.lora-alliance.org/technical-specifications/ rp002-1-0-4-regional-parameters. Advertencia: el documento declara explícitamente que no constituye fuente autoritativa de requisitos regulatorios nacionales (p. 10). Debe citarse como estándar técnico de industria, no como norma regulatoria.}
+      \field{langid}{english}
+      \field{month}{9}
+      \field{title}{{LoRaWAN}{®} Regional Parameters {RP002-1.0.4}}
+      \field{type}{Technical Specification}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://resources.lora-alliance.org/technical-specifications/rp002-1-0-4-regional-parameters
+      \endverb
+      \verb{url}
+      \verb https://resources.lora-alliance.org/technical-specifications/rp002-1-0-4-regional-parameters
+      \endverb
+    \endentry
+    \entry{bce_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=42bc0bdeaed20e139e6969235dbf5791}{%
+           family={{Banco Central del Ecuador}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{42bc0bdeaed20e139e6969235dbf5791}
+      \strng{fullhash}{42bc0bdeaed20e139e6969235dbf5791}
+      \strng{fullhashraw}{42bc0bdeaed20e139e6969235dbf5791}
+      \strng{bibnamehash}{42bc0bdeaed20e139e6969235dbf5791}
+      \strng{authorbibnamehash}{42bc0bdeaed20e139e6969235dbf5791}
+      \strng{authornamehash}{42bc0bdeaed20e139e6969235dbf5791}
+      \strng{authorfullhash}{42bc0bdeaed20e139e6969235dbf5791}
+      \strng{authorfullhashraw}{42bc0bdeaed20e139e6969235dbf5791}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Boletín analítico de evolución de la balanza comercial por productos, Subgerencia de Información Estadística}
+      \field{langid}{spanish}
+      \field{month}{2}
+      \field{note}{Accedido: 6 de noviembre de 2026}
+      \field{title}{Balanza Comercial por Productos: enero--diciembre 2025}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://contenido.bce.fin.ec/documentos/Estadisticas/SectorExterno/BalanzaPagos/balanzaComercial/ebc202602.html
+      \endverb
+      \verb{url}
+      \verb https://contenido.bce.fin.ec/documentos/Estadisticas/SectorExterno/BalanzaPagos/balanzaComercial/ebc202602.html
+      \endverb
+    \endentry
+    \entry{lot_2015}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e93490c28ffb87a7c45f92714282f0fa}{%
+           family={{Asamblea Nacional del Ecuador}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{bibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorbibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authornamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Tercer Suplemento N.º 439}
+      \field{langid}{spanish}
+      \field{month}{2}
+      \field{title}{Ley Orgánica de Telecomunicaciones}
+      \field{year}{2015}
+    \endentry
+    \entry{noboa_de426_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e95948382a68622326d27018d61d2360}{%
+           family={{Presidencia de la República del Ecuador}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{e95948382a68622326d27018d61d2360}
+      \strng{fullhash}{e95948382a68622326d27018d61d2360}
+      \strng{fullhashraw}{e95948382a68622326d27018d61d2360}
+      \strng{bibnamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authorbibnamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authornamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authorfullhash}{e95948382a68622326d27018d61d2360}
+      \strng{authorfullhashraw}{e95948382a68622326d27018d61d2360}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Cuarto Suplemento n.º 312}
+      \field{langid}{spanish}
+      \field{month}{6}
+      \field{note}{Suscrito el 18 de junio de 2026 y publicado el 24 de junio de 2026}
+      \field{title}{Decreto Ejecutivo n.º 426: fusión por absorción del Ministerio de Telecomunicaciones y de la Sociedad de la Información al Ministerio de Infraestructura y Transporte}
+      \field{year}{2026}
+    \endentry
+    \entry{mobiletime_mit_2026}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=f402c1fbf0d3ad77f1b32dd101ddb7b6}{%
+           family={Suárez\bibnamedelima Bernal},
+           familyi={S\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Mobile Time Latinoamérica}%
+      }
+      \strng{namehash}{f402c1fbf0d3ad77f1b32dd101ddb7b6}
+      \strng{fullhash}{f402c1fbf0d3ad77f1b32dd101ddb7b6}
+      \strng{fullhashraw}{f402c1fbf0d3ad77f1b32dd101ddb7b6}
+      \strng{bibnamehash}{f402c1fbf0d3ad77f1b32dd101ddb7b6}
+      \strng{authorbibnamehash}{f402c1fbf0d3ad77f1b32dd101ddb7b6}
+      \strng{authornamehash}{f402c1fbf0d3ad77f1b32dd101ddb7b6}
+      \strng{authorfullhash}{f402c1fbf0d3ad77f1b32dd101ddb7b6}
+      \strng{authorfullhashraw}{f402c1fbf0d3ad77f1b32dd101ddb7b6}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{23}
+      \field{langid}{spanish}
+      \field{month}{6}
+      \field{title}{Ecuador integra telecomunicaciones y transporte en una sola entidad estatal}
+      \field{urlday}{19}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://mobiletime.la/noticias/23/06/2026/ecuador-telecomunicaciones/
+      \endverb
+      \verb{url}
+      \verb https://mobiletime.la/noticias/23/06/2026/ecuador-telecomunicaciones/
+      \endverb
+    \endentry
+    \entry{arcotel_res_tarifas_2022}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Cuarto Suplemento n.º 209}
+      \field{langid}{spanish}
+      \field{month}{12}
+      \field{note}{Expedida el 9 de diciembre de 2022 y publicada el 14 de diciembre de 2022. Accedido: 9 de noviembre de 2026}
+      \field{title}{Resolución 06-08-{ARCOTEL}-2022: Reglamento de derechos por el otorgamiento y renovación de títulos habilitantes para la prestación de servicios de telecomunicaciones, audio y video por suscripción y operaciones de redes privadas; de derechos por otorgamiento y renovación de títulos habilitantes para el uso y explotación del espectro radioeléctrico, y de tarifas por su uso y explotación}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2022/12/RESOLUCIO%CC%81N-06-08-ARCOTEL-2022-REGLAMENTO-DE-TARIFAS-DIRECTORIO-signed-signed.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2022/12/RESOLUCIO%CC%81N-06-08-ARCOTEL-2022-REGLAMENTO-DE-TARIFAS-DIRECTORIO-signed-signed.pdf
+      \endverb
+    \endentry
+    \entry{arcotel_pnf_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Primer Suplemento N.º 253}
+      \field{langid}{spanish}
+      \field{month}{3}
+      \field{note}{Aprobada por el Directorio de la ARCOTEL el 13 de febrero de 2026}
+      \field{title}{Resolución 03-02SO-{ARCOTEL}-2026: Actualización integral del Plan Nacional de Frecuencias}
+      \field{year}{2026}
+    \endentry
+    \entry{arcotel_nt_2018}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial N.º 545}
+      \field{langid}{spanish}
+      \field{note}{Expedida el 1 de agosto de 2018}
+      \field{title}{Resolución {ARCOTEL-2018-0661}: Norma técnica de espectro de uso libre y de espectro para uso determinado en bandas libres}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2019/05/R.O.-545_-Res_ARCOTEL-2018-0661-UL-UDBL.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2019/05/R.O.-545_-Res_ARCOTEL-2018-0661-UL-UDBL.pdf
+      \endverb
+    \endentry
+    \entry{fcc_15247_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=ebef44112b61c13660e3cdc5c1976600}{%
+           family={{Federal Communications Commission}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{ebef44112b61c13660e3cdc5c1976600}
+      \strng{fullhash}{ebef44112b61c13660e3cdc5c1976600}
+      \strng{fullhashraw}{ebef44112b61c13660e3cdc5c1976600}
+      \strng{bibnamehash}{ebef44112b61c13660e3cdc5c1976600}
+      \strng{authorbibnamehash}{ebef44112b61c13660e3cdc5c1976600}
+      \strng{authornamehash}{ebef44112b61c13660e3cdc5c1976600}
+      \strng{authorfullhash}{ebef44112b61c13660e3cdc5c1976600}
+      \strng{authorfullhashraw}{ebef44112b61c13660e3cdc5c1976600}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{47 CFR Part 15, §15.247}
+      \field{langid}{english}
+      \field{note}{Texto vigente en el eCFR. Accedido: 21 de octubre de 2026}
+      \field{title}{Operation within the bands 902--928 {MHz}, 2400--2483.5 {MHz}, and 5725--5850 {MHz}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-C/subject-group-ECFR2f2e5828339709e/section-15.247
+      \endverb
+      \verb{url}
+      \verb https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-C/subject-group-ECFR2f2e5828339709e/section-15.247
+      \endverb
+    \endentry
+    \entry{arcotel_req_redprivada}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{4}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{note}{Accedido: 20 de octubre de 2026}
+      \field{title}{Requisitos: red privada}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/requisitos-red-privada3/
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/requisitos-red-privada3/
+      \endverb
+    \endentry
+    \entry{gobec_tramite_redprivada}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{5}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Portal de trámites gob.ec}
+      \field{langid}{spanish}
+      \field{note}{Accedido: 29 de octubre de 2026}
+      \field{title}{Otorgamiento o renovación del título habilitante de operación de red privada y uso de frecuencias}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.gob.ec/arcotel/tramites/otorgamiento-renovacion-titulo-habilitante-operacion-red-privada-uso-frecuencias
+      \endverb
+      \verb{url}
+      \verb https://www.gob.ec/arcotel/tramites/otorgamiento-renovacion-titulo-habilitante-operacion-red-privada-uso-frecuencias
+      \endverb
+    \endentry
+    \entry{arcotel_req_renovacion}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{6}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{note}{Accedido: 20 de octubre de 2026}
+      \field{title}{Requisitos para renovación: redes privadas}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/requisitos-para-renovacion-redes-privadas2/
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/requisitos-para-renovacion-redes-privadas2/
+      \endverb
+    \endentry
+    \entry{lorawan103}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=54e4c69a3acf837dbb7338a84c4d480f}{%
+           family={{LoRa Alliance Technical Committee}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=20a1734fa7162b1af86bc62c3cc7cde2}{%
+           family={Sornin},
+           familyi={S\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=45c1e882400de9c739c8d6cc9715f42f}{%
+           family={Yegin},
+           familyi={Y\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {LoRa Alliance, Inc.}%
+      }
+      \list{location}{1}{%
+        {Beaverton, OR, USA}%
+      }
+      \strng{namehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{bibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorbibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authornamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{editorbibnamehash}{c3437f80bf3202dfdc56a9625cddd17b}
+      \strng{editornamehash}{c3437f80bf3202dfdc56a9625cddd17b}
+      \strng{editorfullhash}{c3437f80bf3202dfdc56a9625cddd17b}
+      \strng{editorfullhashraw}{c3437f80bf3202dfdc56a9625cddd17b}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{7}
+      \field{title}{{LoRaWAN™ 1.0.3 Specification}}
+      \field{type}{Specification}
+      \field{year}{2018}
+    \endentry
+    \entry{semtech_lorawan_arch}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1696cc5da74cfa805cfbe6dcbfea03f8}{%
+           family={{Semtech Corporation}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Semtech {LoRa} Developer Portal}%
+      }
+      \strng{namehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{fullhash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{fullhashraw}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{bibnamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorbibnamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authornamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorfullhash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorfullhashraw}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Semtech {LoRa} Developer Portal}
+      \field{langid}{english}
+      \field{note}{Accedido: 20 de octubre de 2026}
+      \field{title}{{LoRaWAN} Architecture and Data Flows}
+      \verb{urlraw}
+      \verb https://learn.semtech.com/mod/page/view.php?id=138
+      \endverb
+      \verb{url}
+      \verb https://learn.semtech.com/mod/page/view.php?id=138
+      \endverb
+    \endentry
+    \entry{arcotel_res_05_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Suplemento N.º 407}
+      \field{langid}{spanish}
+      \field{month}{9}
+      \field{note}{Aprobada por el Directorio de la ARCOTEL el 13 de septiembre de 2023 y publicada el 29 de septiembre de 2023}
+      \field{title}{Resolución 05-05-{ARCOTEL}-2023: Modificación del Reglamento para otorgar títulos habilitantes para servicios del régimen general de telecomunicaciones y frecuencias del espectro radioeléctrico}
+      \field{year}{2023}
+    \endentry
+    \entry{arcotel_proyecto_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{8}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Documento sometido a consulta pública (audiencia del 19 de junio de 2023)}
+      \field{langid}{spanish}
+      \field{month}{7}
+      \field{note}{Accedido: 21 de octubre de 2026}
+      \field{title}{Proyecto de resolución: reformas del Reglamento para otorgar títulos habilitantes para servicios del régimen general de telecomunicaciones y frecuencias del espectro radioeléctrico y del Reglamento para la prestación de servicios de telecomunicaciones y servicios de radiodifusión por suscripción para viabilizar la implementación del nuevo servicio de conectividad de internet de los objetos ({IoT})}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2023/07/proyecto_resolucion_reforma_roth_y_reglamento_de_servicios_-_conectividad_iot.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2023/07/proyecto_resolucion_reforma_roth_y_reglamento_de_servicios_-_conectividad_iot.pdf
+      \endverb
+    \endentry
+    \entry{arcotel_homologacion_2017}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{9}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial N.º 15}
+      \field{langid}{spanish}
+      \field{month}{6}
+      \field{note}{Expedida el 10 de mayo de 2017}
+      \field{title}{Resolución 03-03-{ARCOTEL}-2017: Reglamento para homologación y certificación de equipos terminales de telecomunicaciones}
+      \field{year}{2017}
+    \endentry
+    \entry{arcotel_pri_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{10}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Coordinación Técnica de Regulación}
+      \field{langid}{spanish}
+      \field{month}{12}
+      \field{note}{Incluye la modificación de la norma técnica de espectro de uso libre y de espectro para uso determinado en bandas libres, prevista para diciembre de 2026. Accedido: 10 de diciembre de 2026}
+      \field{title}{Plan Regulatorio Institucional 2026 (Anexo 1)}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2025/12/anexo_1__pri_2026_creg.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2025/12/anexo_1__pri_2026_creg.pdf
+      \endverb
+    \endentry
+    \entry{arcotel_pri_2026_act1}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{11}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Dirección Ejecutiva de la ARCOTEL}
+      \field{langid}{spanish}
+      \field{month}{2}
+      \field{note}{Accedido: 10 de diciembre de 2026}
+      \field{title}{Primera actualización del Plan Regulatorio Institucional 2026 (Anexo 2)}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2026/02/anexo_no__2_1ra__actualizacion_pri_2026_arcotel-signed-1.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2026/02/anexo_no__2_1ra__actualizacion_pri_2026_arcotel-signed-1.pdf
+      \endverb
+    \endentry
+    \entry{arcotel_avis_v14}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{12}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Instructivos y formatos: red privada, sitio web de la ARCOTEL}
+      \field{langid}{spanish}
+      \field{note}{Accedido: noviembre de 2026}
+      \field{title}{Aplicativo para Validación de Información ({AVIS}), versión 1.4}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2026/05/avis_user_vrs_1_4.zip
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2026/05/avis_user_vrs_1_4.zip
+      \endverb
+    \endentry
+    \entry{mpceip_air_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=b463d881821e626edeea7d40c1f46e54}{%
+           family={{Ministerio de Producción, Comercio Exterior, Inversiones y Pesca}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b463d881821e626edeea7d40c1f46e54}
+      \strng{fullhash}{b463d881821e626edeea7d40c1f46e54}
+      \strng{fullhashraw}{b463d881821e626edeea7d40c1f46e54}
+      \strng{bibnamehash}{b463d881821e626edeea7d40c1f46e54}
+      \strng{authorbibnamehash}{b463d881821e626edeea7d40c1f46e54}
+      \strng{authornamehash}{b463d881821e626edeea7d40c1f46e54}
+      \strng{authorfullhash}{b463d881821e626edeea7d40c1f46e54}
+      \strng{authorfullhashraw}{b463d881821e626edeea7d40c1f46e54}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Suplemento n.º 676}
+      \field{langid}{spanish}
+      \field{month}{11}
+      \field{note}{Publicado el 5 de noviembre de 2024. Accedido: 10 de diciembre de 2026}
+      \field{title}{Acuerdo Ministerial {MPCEIP-MPCEIP}-2024-0079-A: normativa de la política de Estado de mejora regulatoria}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://asobanca.org.ec/wp-content/uploads/2024/11/Acuerdo-No.MPCEIP-MPCEIP-2024-0079-A-Normativa-politica-de-estado-mejora-regulatoria.pdf
+      \endverb
+      \verb{url}
+      \verb https://asobanca.org.ec/wp-content/uploads/2024/11/Acuerdo-No.MPCEIP-MPCEIP-2024-0079-A-Normativa-politica-de-estado-mejora-regulatoria.pdf
+      \endverb
+    \endentry
+    \entry{constitucion_2008}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=80b08ecaaa773c28f1ad59d69ee6869c}{%
+           family={{Asamblea Constituyente}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{80b08ecaaa773c28f1ad59d69ee6869c}
+      \strng{fullhash}{80b08ecaaa773c28f1ad59d69ee6869c}
+      \strng{fullhashraw}{80b08ecaaa773c28f1ad59d69ee6869c}
+      \strng{bibnamehash}{80b08ecaaa773c28f1ad59d69ee6869c}
+      \strng{authorbibnamehash}{80b08ecaaa773c28f1ad59d69ee6869c}
+      \strng{authornamehash}{80b08ecaaa773c28f1ad59d69ee6869c}
+      \strng{authorfullhash}{80b08ecaaa773c28f1ad59d69ee6869c}
+      \strng{authorfullhashraw}{80b08ecaaa773c28f1ad59d69ee6869c}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial n.º 449}
+      \field{langid}{spanish}
+      \field{month}{10}
+      \field{note}{Publicada el 20 de octubre de 2008}
+      \field{title}{Constitución de la República del Ecuador}
+      \field{year}{2008}
+    \endentry
+    \entry{loraalliancerp002105}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=54e4c69a3acf837dbb7338a84c4d480f}{%
+           family={{LoRa Alliance Technical Committee}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {LoRa Alliance, Inc.}%
+      }
+      \strng{namehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{bibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorbibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authornamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \field{extraname}{3}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{10}
+      \field{note}{Publicada el 8 de octubre de 2025. Accedido: 21 de octubre de 2026}
+      \field{number}{RP002-1.0.5}
+      \field{title}{{RP002-1.0.5 LoRaWAN} Regional Parameters}
+      \field{type}{Technical Specification}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://resources.lora-alliance.org/technical-specifications/rp002-1-0-5-lorawan-regional-parameters
+      \endverb
+      \verb{url}
+      \verb https://resources.lora-alliance.org/technical-specifications/rp002-1-0-5-lorawan-regional-parameters
+      \endverb
+    \endentry
+    \entry{semtech_ism2400}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=1696cc5da74cfa805cfbe6dcbfea03f8}{%
+           family={{Semtech Corporation}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Semtech Corporation}%
+      }
+      \strng{namehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{fullhash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{fullhashraw}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{bibnamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorbibnamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authornamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorfullhash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorfullhashraw}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \field{extraname}{2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{10}
+      \field{note}{Accedido: 10 de diciembre de 2026}
+      \field{number}{TN1300.03, versión 1.0}
+      \field{title}{Physical Layer Proposal 2.4 {GHz}}
+      \field{type}{Nota técnica}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://semtech.com/uploads/technology/LoRa/phy-layer-2g4.pdf
+      \endverb
+      \verb{url}
+      \verb https://semtech.com/uploads/technology/LoRa/phy-layer-2g4.pdf
+      \endverb
+    \endentry
+    \entry{lorawan104}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=54e4c69a3acf837dbb7338a84c4d480f}{%
+           family={{LoRa Alliance Technical Committee}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {LoRa Alliance, Inc.}%
+      }
+      \strng{namehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{bibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorbibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authornamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \field{extraname}{4}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{10}
+      \field{number}{TS001-1.0.4}
+      \field{title}{{LoRaWAN} {L2} 1.0.4 Specification}
+      \field{type}{Technical Specification}
+      \field{year}{2020}
+    \endentry
+    \entry{semtech_an1200_13}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=1696cc5da74cfa805cfbe6dcbfea03f8}{%
+           family={{Semtech Corporation}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{fullhash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{fullhashraw}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{bibnamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorbibnamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authornamehash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorfullhash}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \strng{authorfullhashraw}{1696cc5da74cfa805cfbe6dcbfea03f8}
+      \field{extraname}{3}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{{AN1200.13}: {LoRa} Modem Designer's Guide}
+      \field{year}{2019}
+    \endentry
+    \entry{croce2018orthogonality}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=f14ac235940672a0449c633ce8d772db}{%
+           family={Croce},
+           familyi={C\bibinitperiod},
+           given={Daniele},
+           giveni={D\bibinitperiod}}}%
+        {{hash=52ee08e1a3b54874487c97713121ba16}{%
+           family={Gucciardo},
+           familyi={G\bibinitperiod},
+           given={Michele},
+           giveni={M\bibinitperiod}}}%
+        {{hash=03024b13c2252c4a75822280dad0d04e}{%
+           family={Mangione},
+           familyi={M\bibinitperiod},
+           given={Stefano},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e3bb4c079b1338b21eb3494203c338d3}{%
+           family={Santaromita},
+           familyi={S\bibinitperiod},
+           given={Giuseppe},
+           giveni={G\bibinitperiod}}}%
+        {{hash=945dda2c5bc79fcb1df03b8219d2f90f}{%
+           family={Tinnirello},
+           familyi={T\bibinitperiod},
+           given={Ilenia},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{b513ac867f4e926c7b543ff3ce856c3d}
+      \strng{fullhash}{a57b3ce024044524b1636a63827acc14}
+      \strng{fullhashraw}{a57b3ce024044524b1636a63827acc14}
+      \strng{bibnamehash}{a57b3ce024044524b1636a63827acc14}
+      \strng{authorbibnamehash}{a57b3ce024044524b1636a63827acc14}
+      \strng{authornamehash}{b513ac867f4e926c7b543ff3ce856c3d}
+      \strng{authorfullhash}{a57b3ce024044524b1636a63827acc14}
+      \strng{authorfullhashraw}{a57b3ce024044524b1636a63827acc14}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Letters}
+      \field{langid}{english}
+      \field{number}{4}
+      \field{title}{Impact of {LoRa} imperfect orthogonality: Analysis of link-level performance}
+      \field{volume}{22}
+      \field{year}{2018}
+      \field{pages}{796\bibrangedash 799}
+      \range{pages}{4}
+    \endentry
+    \entry{adelantado2017limits}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=48dc4bcadd5d92bbc29b9da2afb81c49}{%
+           family={Adelantado},
+           familyi={A\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=6cd2811ad319e1a3524638a48bd1bc92}{%
+           family={Vilajosana},
+           familyi={V\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=aa07d4e23c34fd452b2281b43a45a128}{%
+           family={Tuset-Peiro},
+           familyi={T\bibinithyphendelim P\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=a106b8e0ab820b89591c74d01e73a548}{%
+           family={Martinez},
+           familyi={M\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=f8503c936034674b5ff7c7d62706fa2c}{%
+           family={Melià-Seguí},
+           familyi={M\bibinithyphendelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4c062a8e517469fdc8fa60a9041feefb}{%
+           family={Watteyne},
+           familyi={W\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{01290a3a2e81a0ab59cca7b9217cfa45}
+      \strng{fullhash}{ce63df5431fe29838ae7fb65175e37ed}
+      \strng{fullhashraw}{ce63df5431fe29838ae7fb65175e37ed}
+      \strng{bibnamehash}{ce63df5431fe29838ae7fb65175e37ed}
+      \strng{authorbibnamehash}{ce63df5431fe29838ae7fb65175e37ed}
+      \strng{authornamehash}{01290a3a2e81a0ab59cca7b9217cfa45}
+      \strng{authorfullhash}{ce63df5431fe29838ae7fb65175e37ed}
+      \strng{authorfullhashraw}{ce63df5431fe29838ae7fb65175e37ed}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Magazine}
+      \field{langid}{english}
+      \field{number}{9}
+      \field{title}{Understanding the limits of {LoRaWAN}}
+      \field{volume}{55}
+      \field{year}{2017}
+      \field{pages}{34\bibrangedash 40}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/MCOM.2017.1600613
+      \endverb
+    \endentry
+    \entry{abramson1970aloha}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=e6cf695d5633becc85d30ba26c2bf4cc}{%
+           family={Abramson},
+           familyi={A\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{e6cf695d5633becc85d30ba26c2bf4cc}
+      \strng{fullhash}{e6cf695d5633becc85d30ba26c2bf4cc}
+      \strng{fullhashraw}{e6cf695d5633becc85d30ba26c2bf4cc}
+      \strng{bibnamehash}{e6cf695d5633becc85d30ba26c2bf4cc}
+      \strng{authorbibnamehash}{e6cf695d5633becc85d30ba26c2bf4cc}
+      \strng{authornamehash}{e6cf695d5633becc85d30ba26c2bf4cc}
+      \strng{authorfullhash}{e6cf695d5633becc85d30ba26c2bf4cc}
+      \strng{authorfullhashraw}{e6cf695d5633becc85d30ba26c2bf4cc}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{AFIPS Fall Joint Computer Conference}
+      \field{langid}{english}
+      \field{title}{The {ALOHA} system: Another alternative for computer communications}
+      \field{year}{1970}
+      \field{pages}{281\bibrangedash 285}
+      \range{pages}{5}
+    \endentry
+    \entry{bor2016scale}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=2098dc33952e787c36f6b3c4d7f216ce}{%
+           family={Bor},
+           familyi={B\bibinitperiod},
+           given={Martin\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=53323eadc521b4a22e3a15de664e36db}{%
+           family={Roedig},
+           familyi={R\bibinitperiod},
+           given={Utz},
+           giveni={U\bibinitperiod}}}%
+        {{hash=63e219368d47bd58a7cf120cf7b8085c}{%
+           family={Voigt},
+           familyi={V\bibinitperiod},
+           given={Thiemo},
+           giveni={T\bibinitperiod}}}%
+        {{hash=c1203fb444cd1b3dca9ea722c4c84c48}{%
+           family={Alonso},
+           familyi={A\bibinitperiod},
+           given={Juan\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{441032c0dbb0204b55bc62ec986cc4b0}
+      \strng{fullhash}{bdec6736f2f477de076b1a5727539f77}
+      \strng{fullhashraw}{bdec6736f2f477de076b1a5727539f77}
+      \strng{bibnamehash}{bdec6736f2f477de076b1a5727539f77}
+      \strng{authorbibnamehash}{bdec6736f2f477de076b1a5727539f77}
+      \strng{authornamehash}{441032c0dbb0204b55bc62ec986cc4b0}
+      \strng{authorfullhash}{bdec6736f2f477de076b1a5727539f77}
+      \strng{authorfullhashraw}{bdec6736f2f477de076b1a5727539f77}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 19th ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM)}
+      \field{langid}{english}
+      \field{title}{Do {LoRa} low-power wide-area networks scale?}
+      \field{year}{2016}
+      \field{pages}{59\bibrangedash 67}
+      \range{pages}{9}
+    \endentry
+    \entry{petajajarvi2015coverage}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=f6f925e4abc719c0dccb39eb9c368fd9}{%
+           family={Petäjäjärvi},
+           familyi={P\bibinitperiod},
+           given={Juha},
+           giveni={J\bibinitperiod}}}%
+        {{hash=0c5d638f7441e2f7e88b147098cf39a9}{%
+           family={Mikhaylov},
+           familyi={M\bibinitperiod},
+           given={Konstantin},
+           giveni={K\bibinitperiod}}}%
+        {{hash=ca1a509adf49058134d1cfcab7d2856e}{%
+           family={Roivainen},
+           familyi={R\bibinitperiod},
+           given={Antti},
+           giveni={A\bibinitperiod}}}%
+        {{hash=0ccfe957430d2ea1c25f7ed02fe5f4f7}{%
+           family={Hänninen},
+           familyi={H\bibinitperiod},
+           given={Tuomo},
+           giveni={T\bibinitperiod}}}%
+        {{hash=f868e5e4ad9840a5f96c96d9317c520f}{%
+           family={Pettissalo},
+           familyi={P\bibinitperiod},
+           given={Marko},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{78ed16f4a28d94e135a724288584823e}
+      \strng{fullhash}{ad0302009d27e0b928d62e09e9d3d75d}
+      \strng{fullhashraw}{ad0302009d27e0b928d62e09e9d3d75d}
+      \strng{bibnamehash}{ad0302009d27e0b928d62e09e9d3d75d}
+      \strng{authorbibnamehash}{ad0302009d27e0b928d62e09e9d3d75d}
+      \strng{authornamehash}{78ed16f4a28d94e135a724288584823e}
+      \strng{authorfullhash}{ad0302009d27e0b928d62e09e9d3d75d}
+      \strng{authorfullhashraw}{ad0302009d27e0b928d62e09e9d3d75d}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 14th International Conference on ITS Telecommunications (ITST)}
+      \field{langid}{english}
+      \field{title}{On the coverage of {LPWANs}: Range evaluation and channel attenuation model for {LoRa} technology}
+      \field{year}{2015}
+      \field{pages}{55\bibrangedash 59}
+      \range{pages}{5}
+    \endentry
+    \entry{hata1980}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=cd5cdc6a2e131518e4b06bfa43e9c3b5}{%
+           family={Hata},
+           familyi={H\bibinitperiod},
+           given={Masaharu},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{cd5cdc6a2e131518e4b06bfa43e9c3b5}
+      \strng{fullhash}{cd5cdc6a2e131518e4b06bfa43e9c3b5}
+      \strng{fullhashraw}{cd5cdc6a2e131518e4b06bfa43e9c3b5}
+      \strng{bibnamehash}{cd5cdc6a2e131518e4b06bfa43e9c3b5}
+      \strng{authorbibnamehash}{cd5cdc6a2e131518e4b06bfa43e9c3b5}
+      \strng{authornamehash}{cd5cdc6a2e131518e4b06bfa43e9c3b5}
+      \strng{authorfullhash}{cd5cdc6a2e131518e4b06bfa43e9c3b5}
+      \strng{authorfullhashraw}{cd5cdc6a2e131518e4b06bfa43e9c3b5}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Vehicular Technology}
+      \field{langid}{english}
+      \field{month}{8}
+      \field{number}{3}
+      \field{title}{Empirical formula for propagation loss in land mobile radio services}
+      \field{volume}{29}
+      \field{year}{1980}
+      \field{pages}{317\bibrangedash 325}
+      \range{pages}{9}
+    \endentry
+    \entry{loraalliancerp002103}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=54e4c69a3acf837dbb7338a84c4d480f}{%
+           family={{LoRa Alliance Technical Committee}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {LoRa Alliance, Inc.}%
+      }
+      \strng{namehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{bibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorbibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authornamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \field{extraname}{5}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 21 de octubre de 2026}
+      \field{number}{RP002-1.0.3}
+      \field{title}{{RP002-1.0.3 LoRaWAN} Regional Parameters}
+      \field{type}{Technical Specification}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf
+      \endverb
+      \verb{url}
+      \verb https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf
+      \endverb
+    \endentry
+    \entry{ttn_frequency_plans}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=d6d2b2ef177586fdd3acc752a5369164}{%
+           family={{The Things Network}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{fullhash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{fullhashraw}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{bibnamehash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{authorbibnamehash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{authornamehash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{authorfullhash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{authorfullhashraw}{d6d2b2ef177586fdd3acc752a5369164}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Repositorio de GitHub}
+      \field{langid}{english}
+      \field{note}{Archivo frequency-plans.yml. Accedido: 21 de octubre de 2026}
+      \field{title}{lorawan-frequency-plans}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.github.com/TheThingsNetwork/lorawan-frequency-plans
+      \endverb
+      \verb{url}
+      \verb https://www.github.com/TheThingsNetwork/lorawan-frequency-plans
+      \endverb
+    \endentry
+    \entry{arcotel_itcrde_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{13}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Informe técnico IT-CRDE-2026-001}
+      \field{langid}{spanish}
+      \field{month}{1}
+      \field{note}{Fechado el 5 de enero de 2026. Accedido: 21 de octubre de 2026}
+      \field{title}{Informe de la versión final y del cumplimiento del proceso de consultas públicas del proyecto normativo referente a la actualización integral del Plan Nacional de Frecuencias}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2026/01/IT-CRDE-001_Proteccion-Datos-Personales.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2026/01/IT-CRDE-001_Proteccion-Datos-Personales.pdf
+      \endverb
+    \endentry
+    \entry{acma_lipd_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=9668877a4c94b8d05716e4c278cb9f1e}{%
+           family={{Australian Communications and Media Authority}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{9668877a4c94b8d05716e4c278cb9f1e}
+      \strng{fullhash}{9668877a4c94b8d05716e4c278cb9f1e}
+      \strng{fullhashraw}{9668877a4c94b8d05716e4c278cb9f1e}
+      \strng{bibnamehash}{9668877a4c94b8d05716e4c278cb9f1e}
+      \strng{authorbibnamehash}{9668877a4c94b8d05716e4c278cb9f1e}
+      \strng{authornamehash}{9668877a4c94b8d05716e4c278cb9f1e}
+      \strng{authorfullhash}{9668877a4c94b8d05716e4c278cb9f1e}
+      \strng{authorfullhashraw}{9668877a4c94b8d05716e4c278cb9f1e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Federal Register of Legislation, F2025L01047}
+      \field{langid}{english}
+      \field{month}{9}
+      \field{note}{Firmada el 4 de septiembre de 2025; en vigor desde el 1 de octubre de 2025; reemplaza a la licencia de clase de 2015. Accedido: 5 de noviembre de 2026}
+      \field{title}{Radiocommunications (Low Interference Potential Devices) Class Licence 2025}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.legislation.gov.au/F2025L01047/asmade/downloads
+      \endverb
+      \verb{url}
+      \verb https://www.legislation.gov.au/F2025L01047/asmade/downloads
+      \endverb
+    \endentry
+    \entry{itu_r_sm1896_2}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=7ddfb261130d2af8916054bd686f0614}{%
+           family={{International Telecommunication Union}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Telecommunication Union (ITU)}%
+      }
+      \strng{namehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \strng{bibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorbibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authornamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{8}
+      \field{note}{Accedido: 21 de octubre de 2026}
+      \field{number}{SM.1896-2}
+      \field{title}{Frequency ranges for global or regional harmonization of short-range devices}
+      \field{type}{Recommendation ITU-R}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1896-2-202608-I!!PDF-E.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1896-2-202608-I!!PDF-E.pdf
+      \endverb
+    \endentry
+    \entry{ised_rss247_v4}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=3f087dde90db3cfdd0e7b16c37097a51}{%
+           family={{Innovation, Science and Economic Development Canada}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{3f087dde90db3cfdd0e7b16c37097a51}
+      \strng{fullhash}{3f087dde90db3cfdd0e7b16c37097a51}
+      \strng{fullhashraw}{3f087dde90db3cfdd0e7b16c37097a51}
+      \strng{bibnamehash}{3f087dde90db3cfdd0e7b16c37097a51}
+      \strng{authorbibnamehash}{3f087dde90db3cfdd0e7b16c37097a51}
+      \strng{authornamehash}{3f087dde90db3cfdd0e7b16c37097a51}
+      \strng{authorfullhash}{3f087dde90db3cfdd0e7b16c37097a51}
+      \strng{authorfullhashraw}{3f087dde90db3cfdd0e7b16c37097a51}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Radio Standards Specification, Issue 4}
+      \field{langid}{english}
+      \field{month}{7}
+      \field{note}{Publicada el 24 de julio de 2025; reemplaza a la edición 3 (agosto de 2023); período de transición hasta el 24 de enero de 2026}
+      \field{title}{{RSS-247}: Digital Transmission Systems, Frequency Hopping Systems and Licence-Exempt Local Area Network Devices in 902--928 {MHz}, 2400--2483.5 {MHz}, 5150--5350 {MHz}, and 5470--5895 {MHz} bands}
+      \field{year}{2025}
+    \endentry
+    \entry{eu_dec_2018_1538}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=51964341e4da002e0362675417e1ad23}{%
+           family={{Comisión Europea}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{51964341e4da002e0362675417e1ad23}
+      \strng{fullhash}{51964341e4da002e0362675417e1ad23}
+      \strng{fullhashraw}{51964341e4da002e0362675417e1ad23}
+      \strng{bibnamehash}{51964341e4da002e0362675417e1ad23}
+      \strng{authorbibnamehash}{51964341e4da002e0362675417e1ad23}
+      \strng{authornamehash}{51964341e4da002e0362675417e1ad23}
+      \strng{authorfullhash}{51964341e4da002e0362675417e1ad23}
+      \strng{authorfullhashraw}{51964341e4da002e0362675417e1ad23}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Diario Oficial de la Unión Europea}
+      \field{langid}{spanish}
+      \field{note}{Armoniza condiciones técnicas en 874--874,4 MHz y 915--919,4 MHz}
+      \field{title}{Decisión de Ejecución ({UE}) 2018/1538 relativa a la armonización del espectro radioeléctrico para su uso por dispositivos de corto alcance en las bandas de frecuencias de 874--876 y 915--921 {MHz}}
+      \field{year}{2018}
+    \endentry
+    \entry{cept_erc_rec_7003}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=7c78c732fc633c633d2e1be2b21b8a49}{%
+           family={{CEPT}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{7c78c732fc633c633d2e1be2b21b8a49}
+      \strng{fullhash}{7c78c732fc633c633d2e1be2b21b8a49}
+      \strng{fullhashraw}{7c78c732fc633c633d2e1be2b21b8a49}
+      \strng{bibnamehash}{7c78c732fc633c633d2e1be2b21b8a49}
+      \strng{authorbibnamehash}{7c78c732fc633c633d2e1be2b21b8a49}
+      \strng{authornamehash}{7c78c732fc633c633d2e1be2b21b8a49}
+      \strng{authorfullhash}{7c78c732fc633c633d2e1be2b21b8a49}
+      \strng{authorfullhashraw}{7c78c732fc633c633d2e1be2b21b8a49}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Electronic Communications Committee (ECC)}
+      \field{langid}{english}
+      \field{note}{Adoptada el 6 de octubre de 1997; última modificación el 13 de febrero de 2026}
+      \field{title}{{ERC} Recommendation 70-03 relating to the use of Short Range Devices ({SRD})}
+      \field{year}{1997}
+    \endentry
+    \entry{etsi_en300220_2_v331}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=d35591bdf12c3515b328845fbce3fac8}{%
+           family={{ETSI}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {European Telecommunications Standards Institute}%
+      }
+      \strng{namehash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{fullhash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{fullhashraw}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{bibnamehash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{authorbibnamehash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{authornamehash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{authorfullhash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{authorfullhashraw}{d35591bdf12c3515b328845fbce3fac8}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{3}
+      \field{number}{EN 300 220-2 V3.3.1}
+      \field{title}{Short Range Devices ({SRD}) operating in the frequency range 25 {MHz} to 1\,000 {MHz} with power levels ranging up to 500 {mW} e.r.p.; {Part} 2: Harmonised Standard for access to radio spectrum for non specific radio equipment}
+      \field{type}{Harmonised European Standard}
+      \field{year}{2025}
+    \endentry
+    \entry{anatel_ato14448_2017}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=ded7eb514d8758114782b9a880938b60}{%
+           family={{ANATEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{ded7eb514d8758114782b9a880938b60}
+      \strng{fullhash}{ded7eb514d8758114782b9a880938b60}
+      \strng{fullhashraw}{ded7eb514d8758114782b9a880938b60}
+      \strng{bibnamehash}{ded7eb514d8758114782b9a880938b60}
+      \strng{authorbibnamehash}{ded7eb514d8758114782b9a880938b60}
+      \strng{authornamehash}{ded7eb514d8758114782b9a880938b60}
+      \strng{authorfullhash}{ded7eb514d8758114782b9a880938b60}
+      \strng{authorfullhashraw}{ded7eb514d8758114782b9a880938b60}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Agência Nacional de Telecomunicações}
+      \field{langid}{portuguese}
+      \field{month}{12}
+      \field{note}{Modificado, entre otros, por el Ato n.º 14.158, de 1 de octubre de 2025. Accedido: 21 de octubre de 2026}
+      \field{title}{Ato n.º 14.448, de 4 de dezembro de 2017: Requisitos técnicos para a avaliação da conformidade de equipamentos de radiocomunicação de radiação restrita}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://informacoes.anatel.gov.br/legislacao/atos-de-certificacao-de-produtos/2017/1139-ato-14448
+      \endverb
+      \verb{url}
+      \verb https://informacoes.anatel.gov.br/legislacao/atos-de-certificacao-de-produtos/2017/1139-ato-14448
+      \endverb
+    \endentry
+    \entry{anatel_res680_2017}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=ded7eb514d8758114782b9a880938b60}{%
+           family={{ANATEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{ded7eb514d8758114782b9a880938b60}
+      \strng{fullhash}{ded7eb514d8758114782b9a880938b60}
+      \strng{fullhashraw}{ded7eb514d8758114782b9a880938b60}
+      \strng{bibnamehash}{ded7eb514d8758114782b9a880938b60}
+      \strng{authorbibnamehash}{ded7eb514d8758114782b9a880938b60}
+      \strng{authornamehash}{ded7eb514d8758114782b9a880938b60}
+      \strng{authorfullhash}{ded7eb514d8758114782b9a880938b60}
+      \strng{authorfullhashraw}{ded7eb514d8758114782b9a880938b60}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Agência Nacional de Telecomunicações}
+      \field{langid}{portuguese}
+      \field{month}{6}
+      \field{title}{Resolução n.º 680, de 27 de junho de 2017: Regulamento sobre Equipamentos de Radiocomunicação de Radiação Restrita}
+      \field{year}{2017}
+    \endentry
+    \entry{arib_t108}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=e9b0b2542c548d18643839dab281c516}{%
+           family={{ARIB}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {Association of Radio Industries}%
+        {Businesses}%
+      }
+      \strng{namehash}{e9b0b2542c548d18643839dab281c516}
+      \strng{fullhash}{e9b0b2542c548d18643839dab281c516}
+      \strng{fullhashraw}{e9b0b2542c548d18643839dab281c516}
+      \strng{bibnamehash}{e9b0b2542c548d18643839dab281c516}
+      \strng{authorbibnamehash}{e9b0b2542c548d18643839dab281c516}
+      \strng{authornamehash}{e9b0b2542c548d18643839dab281c516}
+      \strng{authorfullhash}{e9b0b2542c548d18643839dab281c516}
+      \strng{authorfullhashraw}{e9b0b2542c548d18643839dab281c516}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 9 de noviembre de 2026}
+      \field{number}{STD-T108, versión 1.5 (traducción al inglés)}
+      \field{title}{920MHz-Band Telemeter, Telecontrol and Data Transmission Radio Equipment}
+      \field{type}{ARIB Standard}
+      \verb{urlraw}
+      \verb https://www.arib.or.jp/english/html/overview/doc/5-STD-T108v1_5-E1.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arib.or.jp/english/html/overview/doc/5-STD-T108v1_5-E1.pdf
+      \endverb
+    \endentry
+    \entry{mic_920mhz}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=263d4e0eff228c6777154888c04ff1b0}{%
+           family={{Ministerio del Interior y Comunicaciones de Japón}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{fullhash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{fullhashraw}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{bibnamehash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{authorbibnamehash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{authornamehash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{authorfullhash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{authorfullhashraw}{263d4e0eff228c6777154888c04ff1b0}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Documento en japonés}
+      \field{langid}{spanish}
+      \field{note}{Accedido: 9 de noviembre de 2026}
+      \field{title}{[Condiciones técnicas de los sistemas inalámbricos de baja potencia en la banda de 920 MHz]}
+      \verb{urlraw}
+      \verb https://www.soumu.go.jp/main_content/000551143.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.soumu.go.jp/main_content/000551143.pdf
+      \endverb
+    \endentry
+    \entry{lorawan_rp103reva}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=54e4c69a3acf837dbb7338a84c4d480f}{%
+           family={{LoRa Alliance Technical Committee}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {LoRa Alliance}%
+      }
+      \strng{namehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{bibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorbibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authornamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \field{extraname}{6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Sección KR920-923. Accedido: 9 de noviembre de 2026}
+      \field{number}{v1.0.3revA}
+      \field{title}{{LoRaWAN} 1.0.3 Regional Parameters}
+      \field{type}{Specification}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://read.uberflip.com/i/1428359/53
+      \endverb
+      \verb{url}
+      \verb https://read.uberflip.com/i/1428359/53
+      \endverb
+    \endentry
+    \entry{ttn_regional_otros}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=d6d2b2ef177586fdd3acc752a5369164}{%
+           family={{The Things Network}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{fullhash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{fullhashraw}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{bibnamehash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{authorbibnamehash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{authornamehash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{authorfullhash}{d6d2b2ef177586fdd3acc752a5369164}
+      \strng{authorfullhashraw}{d6d2b2ef177586fdd3acc752a5369164}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 9 de noviembre de 2026}
+      \field{title}{Regional Parameters: other frequency plans}
+      \verb{urlraw}
+      \verb https://www.thethingsnetwork.org/docs/lorawan/regional-parameters/other/
+      \endverb
+      \verb{url}
+      \verb https://www.thethingsnetwork.org/docs/lorawan/regional-parameters/other/
+      \endverb
+    \endentry
+    \entry{tuv_miit52}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=0d9d1644508afd819e9a17a811796402}{%
+           family={{TÜV SÜD}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{0d9d1644508afd819e9a17a811796402}
+      \strng{fullhash}{0d9d1644508afd819e9a17a811796402}
+      \strng{fullhashraw}{0d9d1644508afd819e9a17a811796402}
+      \strng{bibnamehash}{0d9d1644508afd819e9a17a811796402}
+      \strng{authorbibnamehash}{0d9d1644508afd819e9a17a811796402}
+      \strng{authornamehash}{0d9d1644508afd819e9a17a811796402}
+      \strng{authorfullhash}{0d9d1644508afd819e9a17a811796402}
+      \strng{authorfullhashraw}{0d9d1644508afd819e9a17a811796402}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{E-ssentials, Consumer Products and Retail}
+      \field{langid}{english}
+      \field{month}{1}
+      \field{note}{Resume el Anuncio n.º 52 de 2019 del MIIT, publicado el 28 de noviembre de 2019. Accedido: 9 de noviembre de 2026}
+      \field{title}{China: micro-power short-range radio transmitting equipment approval requirements}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb https://www.tuvsud.com/en-id/e-ssentials-newsletter/consumer-products-and-retail-essentials/e-ssentials-1-2020/china-micro-power-short-range-radio-transmitting-equipment-approval-requirements
+      \endverb
+      \verb{url}
+      \verb https://www.tuvsud.com/en-id/e-ssentials-newsletter/consumer-products-and-retail-essentials/e-ssentials-1-2020/china-micro-power-short-range-radio-transmitting-equipment-approval-requirements
+      \endverb
+    \endentry
+    \entry{rak_miit52}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=c980dfa6c2a4fb351bb047dbee16fe97}{%
+           family={{RAKwireless}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{c980dfa6c2a4fb351bb047dbee16fe97}
+      \strng{fullhash}{c980dfa6c2a4fb351bb047dbee16fe97}
+      \strng{fullhashraw}{c980dfa6c2a4fb351bb047dbee16fe97}
+      \strng{bibnamehash}{c980dfa6c2a4fb351bb047dbee16fe97}
+      \strng{authorbibnamehash}{c980dfa6c2a4fb351bb047dbee16fe97}
+      \strng{authornamehash}{c980dfa6c2a4fb351bb047dbee16fe97}
+      \strng{authorfullhash}{c980dfa6c2a4fb351bb047dbee16fe97}
+      \strng{authorfullhashraw}{c980dfa6c2a4fb351bb047dbee16fe97}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 9 de noviembre de 2026}
+      \field{title}{China's {MIIT} Issues Document No. 52, {LoRa}'s Massive Growth Expected}
+      \verb{urlraw}
+      \verb https://news.rakwireless.com/chinas-miit-issues-document-no-52-lora-massive-growth-expected/
+      \endverb
+      \verb{url}
+      \verb https://news.rakwireless.com/chinas-miit-issues-document-no-52-lora-massive-growth-expected/
+      \endverb
+    \endentry
+    \entry{dot_india_865}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=686e64984ec7b018b5bf3a103a8b0949}{%
+           family={{Department of Telecommunications, Government of India}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{686e64984ec7b018b5bf3a103a8b0949}
+      \strng{fullhash}{686e64984ec7b018b5bf3a103a8b0949}
+      \strng{fullhashraw}{686e64984ec7b018b5bf3a103a8b0949}
+      \strng{bibnamehash}{686e64984ec7b018b5bf3a103a8b0949}
+      \strng{authorbibnamehash}{686e64984ec7b018b5bf3a103a8b0949}
+      \strng{authornamehash}{686e64984ec7b018b5bf3a103a8b0949}
+      \strng{authorfullhash}{686e64984ec7b018b5bf3a103a8b0949}
+      \strng{authorfullhashraw}{686e64984ec7b018b5bf3a103a8b0949}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 9 de noviembre de 2026}
+      \field{title}{Clarification in regard to {ETA} issued under the purview of Gazette Notification No. {G.S.R.} 564({E}) dated 30th July, 2008}
+      \verb{urlraw}
+      \verb https://dot.gov.in/sites/default/files/Clarification%20in%20regard%20to%20ETA%20issued%20under%20the%20purview%20of%20Gazette%20Notification_0.pdf?download=1
+      \endverb
+      \verb{url}
+      \verb https://dot.gov.in/sites/default/files/Clarification%20in%20regard%20to%20ETA%20issued%20under%20the%20purview%20of%20Gazette%20Notification_0.pdf?download=1
+      \endverb
+    \endentry
+    \entry{actility_otros_planes}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=8c8f26764c457cd5f87cd36dc683570b}{%
+           family={{Actility}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{8c8f26764c457cd5f87cd36dc683570b}
+      \strng{fullhash}{8c8f26764c457cd5f87cd36dc683570b}
+      \strng{fullhashraw}{8c8f26764c457cd5f87cd36dc683570b}
+      \strng{bibnamehash}{8c8f26764c457cd5f87cd36dc683570b}
+      \strng{authorbibnamehash}{8c8f26764c457cd5f87cd36dc683570b}
+      \strng{authornamehash}{8c8f26764c457cd5f87cd36dc683570b}
+      \strng{authorfullhash}{8c8f26764c457cd5f87cd36dc683570b}
+      \strng{authorfullhashraw}{8c8f26764c457cd5f87cd36dc683570b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 9 de noviembre de 2026}
+      \field{title}{{LoRaWAN} Frequency Plans Beyond {EU868} \& {US915}: Key Regional Differences}
+      \verb{urlraw}
+      \verb https://www.actility.com/lorawan-other-frequency-plans/
+      \endverb
+      \verb{url}
+      \verb https://www.actility.com/lorawan-other-frequency-plans/
+      \endverb
+    \endentry
+    \entry{india_srd_2021}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=bfa49b86842f0f689bc8989fdd5f970c}{%
+           family={{Ministry of Communications, Government of India}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{bfa49b86842f0f689bc8989fdd5f970c}
+      \strng{fullhash}{bfa49b86842f0f689bc8989fdd5f970c}
+      \strng{fullhashraw}{bfa49b86842f0f689bc8989fdd5f970c}
+      \strng{bibnamehash}{bfa49b86842f0f689bc8989fdd5f970c}
+      \strng{authorbibnamehash}{bfa49b86842f0f689bc8989fdd5f970c}
+      \strng{authornamehash}{bfa49b86842f0f689bc8989fdd5f970c}
+      \strng{authorfullhash}{bfa49b86842f0f689bc8989fdd5f970c}
+      \strng{authorfullhashraw}{bfa49b86842f0f689bc8989fdd5f970c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{note}{Notificadas el 10 de diciembre de 2021. Accedido: 9 de noviembre de 2026}
+      \field{title}{Use of Low Power Equipment in the Frequency Band 865--868 {MHz} for Short Range Devices (Exemption from Licence) Rules, 2021}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://www.thc.nic.in/Central%20Governmental%20Rules/use%20of%20low%20power%20Equipment%20in%20the%20frequency%20band%20865%20to%20868%20MHz%20for%20Short%20Range%20Devices%20Exemption%20from%20Licence%20Rules,2021.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.thc.nic.in/Central%20Governmental%20Rules/use%20of%20low%20power%20Equipment%20in%20the%20frequency%20band%20865%20to%20868%20MHz%20for%20Short%20Range%20Devices%20Exemption%20from%20Licence%20Rules,2021.pdf
+      \endverb
+    \endentry
+    \entry{indotel_res074_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=c44f3b525f050abf4e627abc5b673360}{%
+           family={{INDOTEL}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{c44f3b525f050abf4e627abc5b673360}
+      \strng{fullhash}{c44f3b525f050abf4e627abc5b673360}
+      \strng{fullhashraw}{c44f3b525f050abf4e627abc5b673360}
+      \strng{bibnamehash}{c44f3b525f050abf4e627abc5b673360}
+      \strng{authorbibnamehash}{c44f3b525f050abf4e627abc5b673360}
+      \strng{authornamehash}{c44f3b525f050abf4e627abc5b673360}
+      \strng{authorfullhash}{c44f3b525f050abf4e627abc5b673360}
+      \strng{authorfullhashraw}{c44f3b525f050abf4e627abc5b673360}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Consejo Directivo del Instituto Dominicano de las Telecomunicaciones}
+      \field{langid}{spanish}
+      \field{month}{8}
+      \field{note}{Aprobada el 27 de agosto de 2026. Accedido: 5 de noviembre de 2026}
+      \field{title}{Resolución núm. 074-2026: parámetros de funcionamiento para la operación de equipos y dispositivos de baja potencia y para aplicaciones industriales, científicas y médicas en el segmento de frecuencias 915--928 {MHz}, bajo régimen de licencia genérica}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://indotel.gob.do/wp-content/uploads/2026/09/Res._074-2026_banda_915-928MHz_-__signed.pdf
+      \endverb
+      \verb{url}
+      \verb https://indotel.gob.do/wp-content/uploads/2026/09/Res._074-2026_banda_915-928MHz_-__signed.pdf
+      \endverb
+    \endentry
+    \entry{ane_res105_2020}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=4deab642ff0c81e6b395297af1e32f52}{%
+           family={{Agencia Nacional del Espectro}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{fullhash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{fullhashraw}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{bibnamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorbibnamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authornamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorfullhash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorfullhashraw}{4deab642ff0c81e6b395297af1e32f52}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{ANE, Colombia}
+      \field{langid}{spanish}
+      \field{note}{Título 4 y Anexo 1: espectro de uso libre. Accedido: 5 de noviembre de 2026}
+      \field{title}{Resolución 105 de 2020 (compilación con modificaciones a marzo de 2024)}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.ane.gov.co/Sliders/ANE2024/CompilatoriaResANE105_2020_Mod_Marzo_2024_1.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ane.gov.co/Sliders/ANE2024/CompilatoriaResANE105_2020_Mod_Marzo_2024_1.pdf
+      \endverb
+    \endentry
+    \entry{lot_reforma_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e93490c28ffb87a7c45f92714282f0fa}{%
+           family={{Asamblea Nacional del Ecuador}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{bibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorbibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authornamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Quinto Suplemento N.º 59}
+      \field{langid}{spanish}
+      \field{month}{6}
+      \field{note}{Publicada el 13 de junio de 2025}
+      \field{title}{Ley Orgánica Reformatoria a la Ley Orgánica de Telecomunicaciones}
+      \field{year}{2025}
+    \endentry
+    \entry{asamblea_lot_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e93490c28ffb87a7c45f92714282f0fa}{%
+           family={{Asamblea Nacional del Ecuador}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{bibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorbibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authornamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Noticia institucional}
+      \field{langid}{spanish}
+      \field{month}{4}
+      \field{note}{Publicada el 23 de abril de 2025. Accedido: 24 de noviembre de 2026}
+      \field{title}{56 leyes aprobadas: Asamblea Nacional aprobó Ley Orgánica Reformatoria a la Ley de Telecomunicaciones}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.asambleanacional.gob.ec/es/noticia/105309-56-leyes-aprobadas-asamblea-nacional-aprobo-ley
+      \endverb
+      \verb{url}
+      \verb https://www.asambleanacional.gob.ec/es/noticia/105309-56-leyes-aprobadas-asamblea-nacional-aprobo-ley
+      \endverb
+    \endentry
+    \entry{lexis_de426_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=faae6262d289288fad6ef614fc2e16de}{%
+           family={{Lexis}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{faae6262d289288fad6ef614fc2e16de}
+      \strng{fullhash}{faae6262d289288fad6ef614fc2e16de}
+      \strng{fullhashraw}{faae6262d289288fad6ef614fc2e16de}
+      \strng{bibnamehash}{faae6262d289288fad6ef614fc2e16de}
+      \strng{authorbibnamehash}{faae6262d289288fad6ef614fc2e16de}
+      \strng{authornamehash}{faae6262d289288fad6ef614fc2e16de}
+      \strng{authorfullhash}{faae6262d289288fad6ef614fc2e16de}
+      \strng{authorfullhashraw}{faae6262d289288fad6ef614fc2e16de}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Lexis Noticias}
+      \field{langid}{spanish}
+      \field{month}{6}
+      \field{note}{Publicado el 24 de junio de 2026. Accedido: 10 de diciembre de 2026}
+      \field{title}{Registro Oficial del día: Decretos Ejecutivos 425, 426 y 427 disponen fusión por absorción de seis ministerios}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.lexis.com.ec/noticias/registro-oficial-del-dia-decretos-ejecutivos-425-426-y-427-disponen-fusion-por-absorcion-de-seis-ministerios
+      \endverb
+      \verb{url}
+      \verb https://www.lexis.com.ec/noticias/registro-oficial-del-dia-decretos-ejecutivos-425-426-y-427-disponen-fusion-por-absorcion-de-seis-ministerios
+      \endverb
+    \endentry
+    \entry{rglot_2016}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e95948382a68622326d27018d61d2360}{%
+           family={{Presidencia de la República del Ecuador}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{e95948382a68622326d27018d61d2360}
+      \strng{fullhash}{e95948382a68622326d27018d61d2360}
+      \strng{fullhashraw}{e95948382a68622326d27018d61d2360}
+      \strng{bibnamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authorbibnamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authornamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authorfullhash}{e95948382a68622326d27018d61d2360}
+      \strng{authorfullhashraw}{e95948382a68622326d27018d61d2360}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Suplemento n.º 676}
+      \field{langid}{spanish}
+      \field{month}{1}
+      \field{note}{Publicado el 25 de enero de 2016}
+      \field{title}{Reglamento General a la Ley Orgánica de Telecomunicaciones}
+      \field{year}{2016}
+    \endentry
+    \entry{arcotel_res_02_05_2022}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{14}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Directorio de la ARCOTEL}
+      \field{langid}{spanish}
+      \field{month}{5}
+      \field{note}{Expedida el 4 de mayo de 2022}
+      \field{title}{Resolución 02-05-{ARCOTEL}-2022: Análisis técnico para la determinación de un nuevo servicio de conectividad de internet de los objetos ({IoT})}
+      \field{year}{2022}
+    \endentry
+    \entry{arcotel_it_crds_2022_046}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{15}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{month}{8}
+      \field{note}{Fechado el 31 de agosto de 2022. Accedido: 9 de noviembre de 2026}
+      \field{title}{Informe técnico {IT-CRDS-GR-2022-046}: reformas normativas para la implementación y aplicación del nuevo servicio de conectividad de internet de los objetos {IoT}}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2023/05/informe_it-crds-gr-2022-046.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2023/05/informe_it-crds-gr-2022-046.pdf
+      \endverb
+    \endentry
+    \entry{arcotel_res_02_02se_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{16}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Directorio de la ARCOTEL}
+      \field{langid}{spanish}
+      \field{month}{10}
+      \field{note}{Expedida el 17 de octubre de 2025. Dispone el proceso de consultas públicas del proyecto de reforma al Reglamento para otorgar títulos habilitantes para servicios del régimen general de telecomunicaciones y frecuencias del espectro radioeléctrico. Accedido: 24 de noviembre de 2026}
+      \field{title}{Resolución 02-02{SE}-{ARCOTEL}-2025}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2018/12/Resolucion-No.-02-02SE-ARCOTEL-2025-Refrormas-ROTH_VF_17oct-signed-1-signed1.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2018/12/Resolucion-No.-02-02SE-ARCOTEL-2025-Refrormas-ROTH_VF_17oct-signed-1-signed1.pdf
+      \endverb
+    \endentry
+    \entry{arcotel_res_01_03se_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{17}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Séptimo Suplemento n.º 163}
+      \field{langid}{spanish}
+      \field{month}{11}
+      \field{note}{Publicada el 13 de noviembre de 2025. Accedido: 10 de diciembre de 2026}
+      \field{title}{Resolución 01-03{SE}-{ARCOTEL}-2025: Se reforma el Reglamento para otorgar títulos habilitantes para servicios del régimen general de telecomunicaciones y frecuencias del espectro radioeléctrico}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYjNiNTQwNGEtY2ZkYy00MGJkLWI2NzMtYmU0OTY2MTgxOGRiLnBkZiJ9
+      \endverb
+      \verb{url}
+      \verb https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYjNiNTQwNGEtY2ZkYy00MGJkLWI2NzMtYmU0OTY2MTgxOGRiLnBkZiJ9
+      \endverb
+    \endentry
+    \entry{arcotel_it_crde_2026_017}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{18}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Informe técnico IT-CRDE-2026-017}
+      \field{langid}{spanish}
+      \field{month}{8}
+      \field{note}{Fechado el 17 de agosto de 2026. Accedido: 10 de diciembre de 2026}
+      \field{title}{Informe de la versión 1 del proyecto normativo referente a la actualización de la Resolución {Nro.} {ARCOTEL}-2018-1012}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2026/08/informe_actualizacion_resolucion_arcotel-2018-1012_version_1_2026.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2026/08/informe_actualizacion_resolucion_arcotel-2018-1012_version_1_2026.pdf
+      \endverb
+    \endentry
+    \entry{arcotel_nrh_intel}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{19}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Dirección Técnica de Homologación de Equipos}
+      \field{langid}{spanish}
+      \field{month}{4}
+      \field{note}{Emitido en Quito el 12 de abril de 2018. Accedido: 6 de noviembre de 2026}
+      \field{title}{Oficio n.º {ARCOTEL-CCDH-2018-0338-OF}: certificado de equipos terminales de telecomunicaciones que no requieren homologación n.º {ARCOTEL-NRH-2018-000129}, marca Intel, modelo {NUC8CY}}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://kmpic.asus.com/images/nuc/NUC8i3CYS-Ecuador_Arcotel.pdf
+      \endverb
+      \verb{url}
+      \verb https://kmpic.asus.com/images/nuc/NUC8i3CYS-Ecuador_Arcotel.pdf
+      \endverb
+    \endentry
+    \entry{georgiou2017scale}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=0813182658b8431fe96a2ae30cb0e5e8}{%
+           family={Georgiou},
+           familyi={G\bibinitperiod},
+           given={Orestis},
+           giveni={O\bibinitperiod}}}%
+        {{hash=e8a69868cd64dc2ff1153e27bfcbb865}{%
+           family={Raza},
+           familyi={R\bibinitperiod},
+           given={Usman},
+           giveni={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{c56fe691c00cc1195a7581f3d773773f}
+      \strng{fullhash}{c56fe691c00cc1195a7581f3d773773f}
+      \strng{fullhashraw}{c56fe691c00cc1195a7581f3d773773f}
+      \strng{bibnamehash}{c56fe691c00cc1195a7581f3d773773f}
+      \strng{authorbibnamehash}{c56fe691c00cc1195a7581f3d773773f}
+      \strng{authornamehash}{c56fe691c00cc1195a7581f3d773773f}
+      \strng{authorfullhash}{c56fe691c00cc1195a7581f3d773773f}
+      \strng{authorfullhashraw}{c56fe691c00cc1195a7581f3d773773f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Wireless Communications Letters}
+      \field{langid}{english}
+      \field{number}{2}
+      \field{title}{Low power wide area network analysis: Can {LoRa} scale?}
+      \field{volume}{6}
+      \field{year}{2017}
+      \field{pages}{162\bibrangedash 165}
+      \range{pages}{4}
+    \endentry
+    \entry{raza2017lpwan}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=e8a69868cd64dc2ff1153e27bfcbb865}{%
+           family={Raza},
+           familyi={R\bibinitperiod},
+           given={Usman},
+           giveni={U\bibinitperiod}}}%
+        {{hash=1f6b8ad37fa3e7a63956ecb0d4e12bc0}{%
+           family={Kulkarni},
+           familyi={K\bibinitperiod},
+           given={Parag},
+           giveni={P\bibinitperiod}}}%
+        {{hash=10ca98388652034518be980983547475}{%
+           family={Sooriyabandara},
+           familyi={S\bibinitperiod},
+           given={Mahesh},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a6980af4975037755216192d3602da4}
+      \strng{fullhash}{0e3aace85a5ccdbc655184e3c88c301c}
+      \strng{fullhashraw}{0e3aace85a5ccdbc655184e3c88c301c}
+      \strng{bibnamehash}{0e3aace85a5ccdbc655184e3c88c301c}
+      \strng{authorbibnamehash}{0e3aace85a5ccdbc655184e3c88c301c}
+      \strng{authornamehash}{5a6980af4975037755216192d3602da4}
+      \strng{authorfullhash}{0e3aace85a5ccdbc655184e3c88c301c}
+      \strng{authorfullhashraw}{0e3aace85a5ccdbc655184e3c88c301c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{langid}{english}
+      \field{number}{2}
+      \field{title}{Low power wide area networks: An overview}
+      \field{volume}{19}
+      \field{year}{2017}
+      \field{pages}{855\bibrangedash 873}
+      \range{pages}{19}
+    \endentry
+    \entry{avila2017forestal}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=1c3b07b3f2fed3e2fd04411085173797}{%
+           family={Avila\bibnamedelima Campos},
+           familyi={A\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={Pablo\bibnamedelima Esteban},
+           giveni={P\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Cuenca}%
+      }
+      \list{location}{1}{%
+        {Cuenca, Ecuador}%
+      }
+      \strng{namehash}{1c3b07b3f2fed3e2fd04411085173797}
+      \strng{fullhash}{1c3b07b3f2fed3e2fd04411085173797}
+      \strng{fullhashraw}{1c3b07b3f2fed3e2fd04411085173797}
+      \strng{bibnamehash}{1c3b07b3f2fed3e2fd04411085173797}
+      \strng{authorbibnamehash}{1c3b07b3f2fed3e2fd04411085173797}
+      \strng{authornamehash}{1c3b07b3f2fed3e2fd04411085173797}
+      \strng{authorfullhash}{1c3b07b3f2fed3e2fd04411085173797}
+      \strng{authorfullhashraw}{1c3b07b3f2fed3e2fd04411085173797}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{title}{Evaluación del rango de transmisión de {LoRa} para redes de sensores inalámbricas con {LoRaWAN} en ambientes forestales}
+      \field{type}{Trabajo de titulación de pregrado}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://core.ac.uk/download/288582783.pdf
+      \endverb
+      \verb{url}
+      \verb https://core.ac.uk/download/288582783.pdf
+      \endverb
+    \endentry
+    \entry{alvarez2019irquis}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=b85e70455ec64a808168570a8d679671}{%
+           family={Alvarez\bibnamedelima Aguilar},
+           familyi={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={Carlos\bibnamedelima Arturo},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Cuenca}%
+      }
+      \list{location}{1}{%
+        {Cuenca, Ecuador}%
+      }
+      \strng{namehash}{b85e70455ec64a808168570a8d679671}
+      \strng{fullhash}{b85e70455ec64a808168570a8d679671}
+      \strng{fullhashraw}{b85e70455ec64a808168570a8d679671}
+      \strng{bibnamehash}{b85e70455ec64a808168570a8d679671}
+      \strng{authorbibnamehash}{b85e70455ec64a808168570a8d679671}
+      \strng{authornamehash}{b85e70455ec64a808168570a8d679671}
+      \strng{authorfullhash}{b85e70455ec64a808168570a8d679671}
+      \strng{authorfullhashraw}{b85e70455ec64a808168570a8d679671}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{title}{Evaluación del rango de transmisión de {LoRa} para redes de sensores inalámbricos en un ambiente rural de gran extensión y baja densidad de árboles}
+      \field{type}{Trabajo de titulación de pregrado}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb http://dspace.ucuenca.edu.ec/handle/123456789/32488
+      \endverb
+      \verb{url}
+      \verb http://dspace.ucuenca.edu.ec/handle/123456789/32488
+      \endverb
+    \endentry
+    \entry{andrade2023uda}{thesis}{}{}
+      \name{author}{2}{}{%
+        {{hash=c912302fc34619578888876652a2b721}{%
+           family={Andrade\bibnamedelima Pulgarín},
+           familyi={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Diego\bibnamedelima Fernando},
+           giveni={D\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=cb5d31eb2ebb98fdc8ace7495501f2ee}{%
+           family={Brigss\bibnamedelima Guillén},
+           familyi={B\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={Stalin\bibnamedelima Alexander},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Universidad del Azuay}%
+      }
+      \list{location}{1}{%
+        {Cuenca, Ecuador}%
+      }
+      \strng{namehash}{61c9393425ca8099e4b6405224922ad8}
+      \strng{fullhash}{61c9393425ca8099e4b6405224922ad8}
+      \strng{fullhashraw}{61c9393425ca8099e4b6405224922ad8}
+      \strng{bibnamehash}{61c9393425ca8099e4b6405224922ad8}
+      \strng{authorbibnamehash}{61c9393425ca8099e4b6405224922ad8}
+      \strng{authornamehash}{61c9393425ca8099e4b6405224922ad8}
+      \strng{authorfullhash}{61c9393425ca8099e4b6405224922ad8}
+      \strng{authorfullhashraw}{61c9393425ca8099e4b6405224922ad8}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{title}{Análisis de factibilidad y diseño de una red {LoRaWAN} en {Cuenca} para la comunicación de una red de sensores ambientales, administrada por el {Instituto} de {Estudios} de {Régimen} {Seccional} del {Ecuador} ({IERSE})}
+      \field{type}{Trabajo de graduación de pregrado}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://dspace.uazuay.edu.ec/bitstream/datos/13741/1/19265.pdf
+      \endverb
+      \verb{url}
+      \verb https://dspace.uazuay.edu.ec/bitstream/datos/13741/1/19265.pdf
+      \endverb
+    \endentry
+    \entry{mena2024quito}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=d1e0968ca03e3041bfd5ea8943325c12}{%
+           family={Mena},
+           familyi={M\bibinitperiod},
+           given={Ricardo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=660c94888ea175d0e07a173c74d78fba}{%
+           family={Ramos},
+           familyi={R\bibinitperiod},
+           given={Mario},
+           giveni={M\bibinitperiod}}}%
+        {{hash=906166dcecd26b3df366157a0ed4774c}{%
+           family={Urquiza},
+           familyi={U\bibinitperiod},
+           given={Luis},
+           giveni={L\bibinitperiod}}}%
+        {{hash=c54abb1a22648cbc1cce068da4c08adf}{%
+           family={Vega-Sánchez},
+           familyi={V\bibinithyphendelim S\bibinitperiod},
+           given={José\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{95a9b32c293883c31912dd595a8a36b1}
+      \strng{fullhash}{21c581a91ecdebad7b2be8d302f79fb3}
+      \strng{fullhashraw}{21c581a91ecdebad7b2be8d302f79fb3}
+      \strng{bibnamehash}{21c581a91ecdebad7b2be8d302f79fb3}
+      \strng{authorbibnamehash}{21c581a91ecdebad7b2be8d302f79fb3}
+      \strng{authornamehash}{95a9b32c293883c31912dd595a8a36b1}
+      \strng{authorfullhash}{21c581a91ecdebad7b2be8d302f79fb3}
+      \strng{authorfullhashraw}{21c581a91ecdebad7b2be8d302f79fb3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Engineering Proceedings}
+      \field{langid}{english}
+      \field{number}{1}
+      \field{title}{Comprehensive Evaluation of {LoRaWAN} Technology in Urban and Rural Environments of {Quito}}
+      \field{volume}{77}
+      \field{year}{2024}
+      \field{pages}{28}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/engproc2024077028
+      \endverb
+    \endentry
+    \entry{suarez2023bogota}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=40952d038b871b590ce5c5da7a02cb4f}{%
+           family={Suarez-Suarez},
+           familyi={S\bibinithyphendelim S\bibinitperiod},
+           given={Carlos\bibnamedelima René},
+           giveni={C\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=24a71ecc54c1cce5af67857801427709}{%
+           family={Rueda},
+           familyi={R\bibinitperiod},
+           given={Diego\bibnamedelima F.},
+           giveni={D\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=ad4235bb431d52365e70a7b0928042f5}{%
+           family={Timaná-Eraso},
+           familyi={T\bibinithyphendelim E\bibinitperiod},
+           given={Luis\bibnamedelima Carlos},
+           giveni={L\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=7d524bc39a4efb2257b13abea9a38484}{%
+           family={León-León},
+           familyi={L\bibinithyphendelim L\bibinitperiod},
+           given={José},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{f4d6233d875d93c9d734bae286a40d2d}
+      \strng{fullhash}{7dff0b2281855cf369910bb561542fa4}
+      \strng{fullhashraw}{7dff0b2281855cf369910bb561542fa4}
+      \strng{bibnamehash}{7dff0b2281855cf369910bb561542fa4}
+      \strng{authorbibnamehash}{7dff0b2281855cf369910bb561542fa4}
+      \strng{authornamehash}{f4d6233d875d93c9d734bae286a40d2d}
+      \strng{authorfullhash}{7dff0b2281855cf369910bb561542fa4}
+      \strng{authorfullhashraw}{7dff0b2281855cf369910bb561542fa4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Electronics and Telecommunications}
+      \field{langid}{english}
+      \field{number}{4}
+      \field{title}{Adaptation of Propagation Models to Improve the Coverage Range Prediction of {LoRaWAN} Technology at 915 {MHz} in an Urban Environment}
+      \field{volume}{69}
+      \field{year}{2023}
+      \field{pages}{733\bibrangedash 744}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.24425/ijet.2023.147695
+      \endverb
+    \endentry
+    \entry{lotda_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e93490c28ffb87a7c45f92714282f0fa}{%
+           family={{Asamblea Nacional del Ecuador}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{bibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorbibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authornamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Tercer Suplemento n.º 245}
+      \field{langid}{spanish}
+      \field{month}{2}
+      \field{note}{Publicada el 7 de febrero de 2023; incorpora el art. 13.1 de la LOT sobre redes comunitarias}
+      \field{title}{Ley Orgánica para la Transformación Digital y Audiovisual}
+      \field{year}{2023}
+    \endentry
+    \entry{lopdp_2021}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e93490c28ffb87a7c45f92714282f0fa}{%
+           family={{Asamblea Nacional del Ecuador}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{bibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorbibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authornamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \field{extraname}{5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Quinto Suplemento n.º 459}
+      \field{langid}{spanish}
+      \field{month}{5}
+      \field{note}{Publicada el 26 de mayo de 2021}
+      \field{title}{Ley Orgánica de Protección de Datos Personales}
+      \field{year}{2021}
+    \endentry
+    \entry{ley_ciberseguridad_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e93490c28ffb87a7c45f92714282f0fa}{%
+           family={{Asamblea Nacional del Ecuador}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{bibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorbibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authornamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \field{extraname}{6}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Quinto Suplemento n.º 290}
+      \field{langid}{spanish}
+      \field{month}{5}
+      \field{note}{Publicada el 22 de mayo de 2026}
+      \field{title}{Ley Orgánica para el Fortalecimiento de la Ciberseguridad}
+      \field{year}{2026}
+    \endentry
+    \entry{de195_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e95948382a68622326d27018d61d2360}{%
+           family={{Presidencia de la República del Ecuador}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{e95948382a68622326d27018d61d2360}
+      \strng{fullhash}{e95948382a68622326d27018d61d2360}
+      \strng{fullhashraw}{e95948382a68622326d27018d61d2360}
+      \strng{bibnamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authorbibnamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authornamehash}{e95948382a68622326d27018d61d2360}
+      \strng{authorfullhash}{e95948382a68622326d27018d61d2360}
+      \strng{authorfullhashraw}{e95948382a68622326d27018d61d2360}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Séptimo Suplemento n.º 154}
+      \field{langid}{spanish}
+      \field{month}{10}
+      \field{note}{Publicado el 29 de octubre de 2025}
+      \field{title}{Decreto Ejecutivo n.º 195: reforma al Reglamento General a la Ley Orgánica de Telecomunicaciones}
+      \field{year}{2025}
+    \endentry
+    \entry{arcotel_reglamento_th_2019}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{20}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Edición Especial N.º 144}
+      \field{langid}{spanish}
+      \field{month}{11}
+      \field{title}{Resolución 15-16-{ARCOTEL}-2019: Reforma y codificación al Reglamento para otorgar títulos habilitantes para servicios del régimen general de telecomunicaciones y frecuencias del espectro radioeléctrico}
+      \field{year}{2019}
+    \endentry
+    \entry{arcotel_redes_comunitarias_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{21}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Primer Suplemento n.º 197}
+      \field{langid}{spanish}
+      \field{month}{1}
+      \field{note}{Publicada el 6 de enero de 2026}
+      \field{title}{Resolución n.º {ARCOTEL}-2025-0277: Norma Técnica para la operación de redes comunitarias de telecomunicaciones en el Ecuador}
+      \field{year}{2026}
+    \endentry
+    \entry{conatel_rni_2005}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=b9c1e04852f4ac0d6f8572af3552d370}{%
+           family={{CONATEL}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{b9c1e04852f4ac0d6f8572af3552d370}
+      \strng{fullhash}{b9c1e04852f4ac0d6f8572af3552d370}
+      \strng{fullhashraw}{b9c1e04852f4ac0d6f8572af3552d370}
+      \strng{bibnamehash}{b9c1e04852f4ac0d6f8572af3552d370}
+      \strng{authorbibnamehash}{b9c1e04852f4ac0d6f8572af3552d370}
+      \strng{authornamehash}{b9c1e04852f4ac0d6f8572af3552d370}
+      \strng{authorfullhash}{b9c1e04852f4ac0d6f8572af3552d370}
+      \strng{authorfullhashraw}{b9c1e04852f4ac0d6f8572af3552d370}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial n.º 536}
+      \field{langid}{spanish}
+      \field{month}{3}
+      \field{note}{Expedida el 11 de enero de 2005 y publicada el 3 de marzo de 2005; basada en la Recomendación UIT-T K.52}
+      \field{title}{Resolución 01-01-{CONATEL}-2005: Reglamento de protección de emisiones de radiación no ionizante generadas por uso de frecuencias del espectro radioeléctrico}
+      \field{year}{2005}
+    \endentry
+    \entry{arcotel_avis_2016}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Agencia de Regulación y Control de las Telecomunicaciones}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{22}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{note}{Código IT-DRE-02, versión 1.0. Accedido: 29 de octubre de 2026}
+      \field{title}{Instructivo de trabajo para el uso del aplicativo para validación de información ({AVIS})}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2016/08/INSTRUCTIVO_APLICATIVO_AVIS.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2016/08/INSTRUCTIVO_APLICATIVO_AVIS.pdf
+      \endverb
+    \endentry
+    \entry{anritsu_ms2724b_ds}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=d437bcdbf9effbb95d11e0322b2b2893}{%
+           family={{Anritsu Company}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Anritsu Company}%
+      }
+      \strng{namehash}{d437bcdbf9effbb95d11e0322b2b2893}
+      \strng{fullhash}{d437bcdbf9effbb95d11e0322b2b2893}
+      \strng{fullhashraw}{d437bcdbf9effbb95d11e0322b2b2893}
+      \strng{bibnamehash}{d437bcdbf9effbb95d11e0322b2b2893}
+      \strng{authorbibnamehash}{d437bcdbf9effbb95d11e0322b2b2893}
+      \strng{authornamehash}{d437bcdbf9effbb95d11e0322b2b2893}
+      \strng{authorfullhash}{d437bcdbf9effbb95d11e0322b2b2893}
+      \strng{authorfullhashraw}{d437bcdbf9effbb95d11e0322b2b2893}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 10 de diciembre de 2026}
+      \field{number}{11410-00407, Rev. H}
+      \field{title}{{MS2724B Spectrum Master: 20 GHz High Performance Handheld Spectrum Analyzer. Technical Data Sheet}}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://cms.trsrentelco.com/sites/default/files/resources-pdfs/Anritsu_MS2724B_Specs_and_manuals.pdf
+      \endverb
+      \verb{url}
+      \verb https://cms.trsrentelco.com/sites/default/files/resources-pdfs/Anritsu_MS2724B_Specs_and_manuals.pdf
+      \endverb
+    \endentry
+    \entry{tinysa_specs}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=2c0071c7409fea2b083352627bc42ca8}{%
+           family={{Eleshop}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{2c0071c7409fea2b083352627bc42ca8}
+      \strng{fullhash}{2c0071c7409fea2b083352627bc42ca8}
+      \strng{fullhashraw}{2c0071c7409fea2b083352627bc42ca8}
+      \strng{bibnamehash}{2c0071c7409fea2b083352627bc42ca8}
+      \strng{authorbibnamehash}{2c0071c7409fea2b083352627bc42ca8}
+      \strng{authornamehash}{2c0071c7409fea2b083352627bc42ca8}
+      \strng{authorfullhash}{2c0071c7409fea2b083352627bc42ca8}
+      \strng{authorfullhashraw}{2c0071c7409fea2b083352627bc42ca8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Distribuidor autorizado del tinySA; reproduce la ficha técnica del fabricante}
+      \field{langid}{english}
+      \field{note}{Ficha técnica original en el wiki del proyecto (https://www.tinysa.org/wiki/). Accedido: 6 de noviembre de 2026}
+      \field{title}{tinySA spectrum analyser: especificaciones del modelo básico}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://eleshop.eu/tinysa-spectrum-analyser.html
+      \endverb
+      \verb{url}
+      \verb https://eleshop.eu/tinysa-spectrum-analyser.html
+      \endverb
+    \endentry
+    \entry{siglent_ssa3000xplus_ds}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=2d12b6707e41858a68dc150dd821f2cd}{%
+           family={{SIGLENT Technologies}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {SIGLENT Technologies}%
+      }
+      \strng{namehash}{2d12b6707e41858a68dc150dd821f2cd}
+      \strng{fullhash}{2d12b6707e41858a68dc150dd821f2cd}
+      \strng{fullhashraw}{2d12b6707e41858a68dc150dd821f2cd}
+      \strng{bibnamehash}{2d12b6707e41858a68dc150dd821f2cd}
+      \strng{authorbibnamehash}{2d12b6707e41858a68dc150dd821f2cd}
+      \strng{authornamehash}{2d12b6707e41858a68dc150dd821f2cd}
+      \strng{authorfullhash}{2d12b6707e41858a68dc150dd821f2cd}
+      \strng{authorfullhashraw}{2d12b6707e41858a68dc150dd821f2cd}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 10 de diciembre de 2026}
+      \field{number}{DS0703P-E04G}
+      \field{title}{{SSA3000X Plus Spectrum Analyzer DataSheet}}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://int.siglent.com/u_file/download/24_07_10/SSA3000X%20Plus_DataSheet_E04G.pdf
+      \endverb
+      \verb{url}
+      \verb https://int.siglent.com/u_file/download/24_07_10/SSA3000X%20Plus_DataSheet_E04G.pdf
+      \endverb
+    \endentry
+    \entry{rs_he300}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=617503f92c81ed082c208b4583de2105}{%
+           family={{Rohde \& Schwarz}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{617503f92c81ed082c208b4583de2105}
+      \strng{fullhash}{617503f92c81ed082c208b4583de2105}
+      \strng{fullhashraw}{617503f92c81ed082c208b4583de2105}
+      \strng{bibnamehash}{617503f92c81ed082c208b4583de2105}
+      \strng{authorbibnamehash}{617503f92c81ed082c208b4583de2105}
+      \strng{authornamehash}{617503f92c81ed082c208b4583de2105}
+      \strng{authorfullhash}{617503f92c81ed082c208b4583de2105}
+      \strng{authorfullhashraw}{617503f92c81ed082c208b4583de2105}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Hoja de datos, catálogo de productos 2015, pp.~64--65}
+      \field{langid}{english}
+      \field{note}{Accedido: 24 de noviembre de 2026}
+      \field{title}{{R\&S}{®}{HE300} Active Directional Antenna}
+      \field{year}{2015}
+      \verb{urlraw}
+      \verb https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_common_library/dl_brochures_and_datasheets/pdf_1/HE300_cat_2015_64-65.pdf
+      \endverb
+      \verb{url}
+      \verb https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_common_library/dl_brochures_and_datasheets/pdf_1/HE300_cat_2015_64-65.pdf
+      \endverb
+    \endentry
+    \entry{itu_r_m2292}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=7ddfb261130d2af8916054bd686f0614}{%
+           family={{International Telecommunication Union}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Telecommunication Union (ITU)}%
+      }
+      \strng{namehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \strng{bibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorbibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authornamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{number}{M.2292-0}
+      \field{title}{Characteristics of terrestrial {IMT}-Advanced systems for frequency sharing/interference analyses}
+      \field{type}{Report ITU-R}
+      \field{year}{2014}
+    \endentry
+    \entry{peru_ds006_2013}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=dbc4c3b7de0fca9477d61c709837cdc0}{%
+           family={{Ministerio de Transportes y Comunicaciones del Perú}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{fullhash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{fullhashraw}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{bibnamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorbibnamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authornamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorfullhash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorfullhashraw}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Diario Oficial El Peruano}
+      \field{langid}{spanish}
+      \field{month}{4}
+      \field{note}{Publicado el 4 de abril de 2013; califica las bandas de 915--928 MHz y 916--928 MHz como no licenciadas}
+      \field{title}{Decreto Supremo n.º 006-2013-MTC: modifican el TUO del Reglamento General de la Ley de Telecomunicaciones}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://busquedas.elperuano.pe/normaslegales/modifican-el-tuo-del-reglamento-general-de-la-ley-de-telecom-decreto-supremo-n-006-2013-mtc-920101-7/
+      \endverb
+      \verb{url}
+      \verb https://busquedas.elperuano.pe/normaslegales/modifican-el-tuo-del-reglamento-general-de-la-ley-de-telecom-decreto-supremo-n-006-2013-mtc-920101-7/
+      \endverb
+    \endentry
+    \entry{peru_rm199_2013}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=dbc4c3b7de0fca9477d61c709837cdc0}{%
+           family={{Ministerio de Transportes y Comunicaciones del Perú}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{fullhash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{fullhashraw}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{bibnamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorbibnamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authornamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorfullhash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorfullhashraw}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Diario Oficial El Peruano}
+      \field{langid}{spanish}
+      \field{month}{4}
+      \field{note}{Publicada el 18 de abril de 2013; condiciones de operación y etiquetado de equipos en 915--928 MHz}
+      \field{title}{Resolución Ministerial n.º 199-2013-MTC/03: modifican la R.M. n.º 777-2005-MTC/03 y la nota P57A del Plan Nacional de Atribución de Frecuencias}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://busquedas.elperuano.pe/normaslegales/modifican-la-rm-n-777-2005-mtc03-y-la-nota-p57a-del-plan-resolucion-ministerial-n-199-2013-mtc03-925412-1/
+      \endverb
+      \verb{url}
+      \verb https://busquedas.elperuano.pe/normaslegales/modifican-la-rm-n-777-2005-mtc03-y-la-nota-p57a-del-plan-resolucion-ministerial-n-199-2013-mtc03-925412-1/
+      \endverb
+    \endentry
+    \entry{peru_pnaf_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=dbc4c3b7de0fca9477d61c709837cdc0}{%
+           family={{Ministerio de Transportes y Comunicaciones del Perú}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{fullhash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{fullhashraw}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{bibnamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorbibnamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authornamehash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorfullhash}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \strng{authorfullhashraw}{dbc4c3b7de0fca9477d61c709837cdc0}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Diario Oficial El Peruano}
+      \field{langid}{spanish}
+      \field{month}{5}
+      \field{note}{Publicada el 19 de mayo de 2023; mantiene vigentes las condiciones de operación de la R.M. n.º 777-2005-MTC/03 para 915--928 MHz}
+      \field{title}{Resolución Ministerial n.º 0597-2023-MTC/01.03: aprueban el Plan Nacional de Atribución de Frecuencias}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://busquedas.elperuano.pe/normaslegales/aprueban-el-plan-nacional-de-atribucion-de-frecuencias-pna-resolucion-ministerial-n-0597-2023-mtc0103-2179158-1/
+      \endverb
+      \verb{url}
+      \verb https://busquedas.elperuano.pe/normaslegales/aprueban-el-plan-nacional-de-atribucion-de-frecuencias-pna-resolucion-ministerial-n-0597-2023-mtc0103-2179158-1/
+      \endverb
+    \endentry
+    \entry{ane_900mhz_2022}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=4deab642ff0c81e6b395297af1e32f52}{%
+           family={{Agencia Nacional del Espectro}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{fullhash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{fullhashraw}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{bibnamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorbibnamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authornamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorfullhash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorfullhashraw}{4deab642ff0c81e6b395297af1e32f52}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{ANE, Colombia}
+      \field{langid}{spanish}
+      \field{month}{12}
+      \field{title}{Propuesta de uso para la banda de 900 {MHz}}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://www.ane.gov.co/Sliders/archivos/GestionTecnica/Estudios%20de%20gesti%C3%B3n%20y%20planeaci%C3%B3n/900%20MHz/Documentos/PropuestaUsoBanda900MHz.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ane.gov.co/Sliders/archivos/GestionTecnica/Estudios%20de%20gesti%C3%B3n%20y%20planeaci%C3%B3n/900%20MHz/Documentos/PropuestaUsoBanda900MHz.pdf
+      \endverb
+    \endentry
+    \entry{eu_dec_2025_2499}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=51964341e4da002e0362675417e1ad23}{%
+           family={{Comisión Europea}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{51964341e4da002e0362675417e1ad23}
+      \strng{fullhash}{51964341e4da002e0362675417e1ad23}
+      \strng{fullhashraw}{51964341e4da002e0362675417e1ad23}
+      \strng{bibnamehash}{51964341e4da002e0362675417e1ad23}
+      \strng{authorbibnamehash}{51964341e4da002e0362675417e1ad23}
+      \strng{authornamehash}{51964341e4da002e0362675417e1ad23}
+      \strng{authorfullhash}{51964341e4da002e0362675417e1ad23}
+      \strng{authorfullhashraw}{51964341e4da002e0362675417e1ad23}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Official Journal of the European Union, L series}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{note}{Publicada el 11 de diciembre de 2025; incorpora EN 300 220-2 V3.3.1 y EN 303 659 V1.1.1, sobre redes de datos de dispositivos de corto alcance en 865--868 MHz y 915--919,4 MHz}
+      \field{title}{Commission Implementing Decision ({EU}) 2025/2499 of 9 December 2025 amending Implementing Decision ({EU}) 2022/2191 as regards harmonised standards for short range devices and mobile communication on board aircraft systems}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb http://data.europa.eu/eli/dec_impl/2025/2499/oj
+      \endverb
+      \verb{url}
+      \verb http://data.europa.eu/eli/dec_impl/2025/2499/oj
+      \endverb
+    \endentry
+    \entry{loraalliancerp002100}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=54e4c69a3acf837dbb7338a84c4d480f}{%
+           family={{LoRa Alliance Technical Committee}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {LoRa Alliance, Inc.}%
+      }
+      \strng{namehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{fullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{bibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorbibnamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authornamehash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhash}{54e4c69a3acf837dbb7338a84c4d480f}
+      \strng{authorfullhashraw}{54e4c69a3acf837dbb7338a84c4d480f}
+      \field{extraname}{7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Accedido: 5 de noviembre de 2026}
+      \field{number}{RP002-1.0.0}
+      \field{title}{{RP002-1.0.0 LoRaWAN} Regional Parameters}
+      \field{type}{Technical Specification}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://lora-alliance.org/wp-content/uploads/2019/11/rp_2-1.0.0_final_release.pdf
+      \endverb
+      \verb{url}
+      \verb https://lora-alliance.org/wp-content/uploads/2019/11/rp_2-1.0.0_final_release.pdf
+      \endverb
+    \endentry
+    \entry{itu_r_sm1880_3}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=7ddfb261130d2af8916054bd686f0614}{%
+           family={{International Telecommunication Union}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Telecommunication Union (ITU)}%
+      }
+      \strng{namehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{fullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \strng{bibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorbibnamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authornamehash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhash}{7ddfb261130d2af8916054bd686f0614}
+      \strng{authorfullhashraw}{7ddfb261130d2af8916054bd686f0614}
+      \field{extraname}{5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{8}
+      \field{note}{Aprobación comunicada en la Circular Administrativa CACE/1204 de la UIT}
+      \field{number}{SM.1880-3}
+      \field{title}{Spectrum occupancy measurement and evaluation}
+      \field{type}{Recommendation ITU-R}
+      \field{year}{2026}
+    \endentry
+    \entry{tgpp_ts36101}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=d35591bdf12c3515b328845fbce3fac8}{%
+           family={{ETSI}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {European Telecommunications Standards Institute}%
+      }
+      \strng{namehash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{fullhash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{fullhashraw}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{bibnamehash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{authorbibnamehash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{authornamehash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{authorfullhash}{d35591bdf12c3515b328845fbce3fac8}
+      \strng{authorfullhashraw}{d35591bdf12c3515b328845fbce3fac8}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{2}
+      \field{note}{Tabla 5.6-1, configuración del ancho de banda de transmisión}
+      \field{number}{ETSI TS 136 101 V18.8.0}
+      \field{title}{{LTE}; Evolved Universal Terrestrial Radio Access ({E-UTRA}); User Equipment ({UE}) radio transmission and reception (3GPP TS 36.101 version 18.8.0 Release 18)}
+      \field{type}{Technical Specification}
+      \field{year}{2025}
+    \endentry
+    \entry{arg_res581_2018}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=6e589df54f66a264bf26a63af050788e}{%
+           family={{Ministerio de Modernización de la República Argentina}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{6e589df54f66a264bf26a63af050788e}
+      \strng{fullhash}{6e589df54f66a264bf26a63af050788e}
+      \strng{fullhashraw}{6e589df54f66a264bf26a63af050788e}
+      \strng{bibnamehash}{6e589df54f66a264bf26a63af050788e}
+      \strng{authorbibnamehash}{6e589df54f66a264bf26a63af050788e}
+      \strng{authornamehash}{6e589df54f66a264bf26a63af050788e}
+      \strng{authorfullhash}{6e589df54f66a264bf26a63af050788e}
+      \strng{authorfullhashraw}{6e589df54f66a264bf26a63af050788e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{month}{9}
+      \field{note}{Dictada el 4 de septiembre de 2018}
+      \field{title}{Resolución {RESOL-2018-581-APN-MM}: bandas de frecuencias de uso compartido}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://www.enacom.gob.ar/multimedia/normativas/2018/res581MM.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.enacom.gob.ar/multimedia/normativas/2018/res581MM.pdf
+      \endverb
+    \endentry
+    \entry{arg_res4653_2019}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=63c3ec83a795dd07c04f8b45b8183c16}{%
+           family={{ENACOM}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{63c3ec83a795dd07c04f8b45b8183c16}
+      \strng{fullhash}{63c3ec83a795dd07c04f8b45b8183c16}
+      \strng{fullhashraw}{63c3ec83a795dd07c04f8b45b8183c16}
+      \strng{bibnamehash}{63c3ec83a795dd07c04f8b45b8183c16}
+      \strng{authorbibnamehash}{63c3ec83a795dd07c04f8b45b8183c16}
+      \strng{authornamehash}{63c3ec83a795dd07c04f8b45b8183c16}
+      \strng{authorfullhash}{63c3ec83a795dd07c04f8b45b8183c16}
+      \strng{authorfullhashraw}{63c3ec83a795dd07c04f8b45b8183c16}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{month}{10}
+      \field{note}{Dictada el 29 de octubre de 2019}
+      \field{title}{Resolución 4653/2019 [condiciones técnicas de las estaciones que operan en bandas de uso compartido]}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://www.enacom.gob.ar/multimedia/normativas/2019/res4653.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.enacom.gob.ar/multimedia/normativas/2019/res4653.pdf
+      \endverb
+    \endentry
+    \entry{siget_ism}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=2fb23d91923f99bf650adb4e8772f82b}{%
+           family={{SIGET}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{2fb23d91923f99bf650adb4e8772f82b}
+      \strng{fullhash}{2fb23d91923f99bf650adb4e8772f82b}
+      \strng{fullhashraw}{2fb23d91923f99bf650adb4e8772f82b}
+      \strng{bibnamehash}{2fb23d91923f99bf650adb4e8772f82b}
+      \strng{authorbibnamehash}{2fb23d91923f99bf650adb4e8772f82b}
+      \strng{authornamehash}{2fb23d91923f99bf650adb4e8772f82b}
+      \strng{authorfullhash}{2fb23d91923f99bf650adb4e8772f82b}
+      \strng{authorfullhashraw}{2fb23d91923f99bf650adb4e8772f82b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Portal de Transparencia de El Salvador, documento de servicio 9905}
+      \field{langid}{spanish}
+      \field{note}{Accedido: 9 de noviembre de 2026}
+      \field{title}{[Condiciones del Cuadro Nacional de Atribución de Frecuencias para dispositivos de baja potencia y equipos en bandas ICM]}
+      \verb{urlraw}
+      \verb https://www.transparencia.gob.sv/institutions/siget/services/9905.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.transparencia.gob.sv/institutions/siget/services/9905.pdf
+      \endverb
+    \endentry
+    \entry{ane_res028_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=4deab642ff0c81e6b395297af1e32f52}{%
+           family={{Agencia Nacional del Espectro}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{fullhash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{fullhashraw}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{bibnamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorbibnamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authornamehash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorfullhash}{4deab642ff0c81e6b395297af1e32f52}
+      \strng{authorfullhashraw}{4deab642ff0c81e6b395297af1e32f52}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{month}{1}
+      \field{note}{Dada el 26 de enero de 2026}
+      \field{title}{Resolución 000028 de 2026: por medio de la cual se modifican los artículos 1.2.10, 1.7.1, 1.7.2 y la nota nacional {CLM} 21 del artículo 5.1.1 de la Resolución 105 de 2020 y se actualiza el Cuadro Nacional de Atribución de Bandas de Frecuencia}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://ane.gov.co/Sliders/archivos/Normatividad/2.%20DE%20LA%20ANE/Resoluciones%20ANE/Planeaci%C3%B3n%20de%20Espectro/RESOLUCION000028DEL26012026.pdf
+      \endverb
+      \verb{url}
+      \verb https://ane.gov.co/Sliders/archivos/Normatividad/2.%20DE%20LA%20ANE/Resoluciones%20ANE/Planeaci%C3%B3n%20de%20Espectro/RESOLUCION000028DEL26012026.pdf
+      \endverb
+    \endentry
+    \entry{inec_dpa_2015}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=a98355f5c0cde3a9866bcfeb075ad4e9}{%
+           family={{Instituto Nacional de Estadística y Censos}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{a98355f5c0cde3a9866bcfeb075ad4e9}
+      \strng{fullhash}{a98355f5c0cde3a9866bcfeb075ad4e9}
+      \strng{fullhashraw}{a98355f5c0cde3a9866bcfeb075ad4e9}
+      \strng{bibnamehash}{a98355f5c0cde3a9866bcfeb075ad4e9}
+      \strng{authorbibnamehash}{a98355f5c0cde3a9866bcfeb075ad4e9}
+      \strng{authornamehash}{a98355f5c0cde3a9866bcfeb075ad4e9}
+      \strng{authorfullhash}{a98355f5c0cde3a9866bcfeb075ad4e9}
+      \strng{authorfullhashraw}{a98355f5c0cde3a9866bcfeb075ad4e9}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Redistribuida en formato TopoJSON simplificado en el paquete npm ec-atlas, versión 0.0.7}
+      \field{langid}{spanish}
+      \field{title}{Cartografía de la División Político-Administrativa del Ecuador: límites parroquiales, edición 2015}
+      \field{urlday}{19}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2015}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.npmjs.com/package/ec-atlas
+      \endverb
+      \verb{url}
+      \verb https://www.npmjs.com/package/ec-atlas
+      \endverb
+    \endentry
+    \entry{zebra_rfd8500_2022}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=3bb659bcbae865a3a9ea703e54a58f57}{%
+           family={{SPORTON International Inc.}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Zebra Technologies Corporation}%
+      }
+      \strng{namehash}{3bb659bcbae865a3a9ea703e54a58f57}
+      \strng{fullhash}{3bb659bcbae865a3a9ea703e54a58f57}
+      \strng{fullhashraw}{3bb659bcbae865a3a9ea703e54a58f57}
+      \strng{bibnamehash}{3bb659bcbae865a3a9ea703e54a58f57}
+      \strng{authorbibnamehash}{3bb659bcbae865a3a9ea703e54a58f57}
+      \strng{authornamehash}{3bb659bcbae865a3a9ea703e54a58f57}
+      \strng{authorfullhash}{3bb659bcbae865a3a9ea703e54a58f57}
+      \strng{authorfullhashraw}{3bb659bcbae865a3a9ea703e54a58f57}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{{FCC} Radio Test Report: {RFD8500} {UHF} {RFID} Reader ({FCC ID}: {UZ7RFD8500})}
+      \field{type}{techreport}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://fcc.report/FCC-ID/UZ7RFD8500/6106700.pdf
+      \endverb
+      \verb{url}
+      \verb https://fcc.report/FCC-ID/UZ7RFD8500/6106700.pdf
+      \endverb
+    \endentry
+    \entry{barrera_registro_lorawan_2026}{software}{}{}
+      \name{author}{1}{}{%
+        {{hash=42f3fbae510bd93045946825f8437a79}{%
+           family={Barrera\bibnamedelima Saavedra},
+           familyi={B\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Karla\bibnamedelima Victoria},
+           giveni={K\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Universidad de Cuenca}%
+      }
+      \strng{namehash}{42f3fbae510bd93045946825f8437a79}
+      \strng{fullhash}{42f3fbae510bd93045946825f8437a79}
+      \strng{fullhashraw}{42f3fbae510bd93045946825f8437a79}
+      \strng{bibnamehash}{42f3fbae510bd93045946825f8437a79}
+      \strng{authorbibnamehash}{42f3fbae510bd93045946825f8437a79}
+      \strng{authornamehash}{42f3fbae510bd93045946825f8437a79}
+      \strng{authorfullhash}{42f3fbae510bd93045946825f8437a79}
+      \strng{authorfullhashraw}{42f3fbae510bd93045946825f8437a79}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{note}{Código fuente con licencia MIT; versión en línea en https://karlaesterilla.github.io/registro-lorawan/}
+      \field{title}{Registro de redes {LoRaWAN} en {Ecuador}: prototipo de aplicativo web}
+      \field{version}{1.0}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.5281/zenodo.25466993
+      \endverb
+      \verb{urlraw}
+      \verb https://github.com/KarlaEsterilla/registro-lorawan
+      \endverb
+      \verb{url}
+      \verb https://github.com/KarlaEsterilla/registro-lorawan
+      \endverb
+    \endentry
+    \entry{looeta_2018}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e93490c28ffb87a7c45f92714282f0fa}{%
+           family={{Asamblea Nacional del Ecuador}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{fullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{bibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorbibnamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authornamehash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhash}{e93490c28ffb87a7c45f92714282f0fa}
+      \strng{authorfullhashraw}{e93490c28ffb87a7c45f92714282f0fa}
+      \field{extraname}{7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Registro Oficial, Suplemento N.º 353}
+      \field{langid}{spanish}
+      \field{month}{10}
+      \field{note}{Publicada el 23 de octubre de 2018. Accedido: 24 de noviembre de 2026}
+      \field{title}{Ley Orgánica para la Optimización y Eficiencia de Trámites Administrativos}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://www.gob.ec/sites/default/files/regulations/2026-09/LOOETA.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.gob.ec/sites/default/files/regulations/2026-09/LOOETA.pdf
+      \endverb
+    \endentry
+    \entry{olc_spec}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=8b36e9207c24c76e6719268e49201d94}{%
+           family={{Google}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{fullhash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{fullhashraw}{8b36e9207c24c76e6719268e49201d94}
+      \strng{bibnamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorbibnamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authornamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorfullhash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorfullhashraw}{8b36e9207c24c76e6719268e49201d94}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Repositorio de GitHub}
+      \field{langid}{english}
+      \field{note}{Accedido: 29 de octubre de 2026}
+      \field{title}{Open Location Code: especificación y bibliotecas de referencia}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/google/open-location-code
+      \endverb
+      \verb{url}
+      \verb https://github.com/google/open-location-code
+      \endverb
+    \endentry
+    \entry{gobec_tramite_temporal}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{23}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Portal de trámites gob.ec}
+      \field{langid}{spanish}
+      \field{note}{Accedido: 29 de octubre de 2026}
+      \field{title}{Otorgamiento o renovación de frecuencias temporales de telecomunicaciones}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.gob.ec/arcotel/tramites/otorgamiento-renovacion-frecuencias-temporales-telecomunicaciones
+      \endverb
+      \verb{url}
+      \verb https://www.gob.ec/arcotel/tramites/otorgamiento-renovacion-frecuencias-temporales-telecomunicaciones
+      \endverb
+    \endentry
+    \entry{arcotel_req_temporal}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66c9ba8d221ebece6727a82b1bebabba}{%
+           family={{ARCOTEL}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{fullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{bibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorbibnamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authornamehash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhash}{66c9ba8d221ebece6727a82b1bebabba}
+      \strng{authorfullhashraw}{66c9ba8d221ebece6727a82b1bebabba}
+      \field{extraname}{24}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Sitio web de la ARCOTEL}
+      \field{langid}{spanish}
+      \field{note}{Incluye el certificado de la DGAC para estructuras a menos de 500 m de sistemas de navegación aérea. Accedido: 29 de octubre de 2026}
+      \field{title}{Requisitos: temporal de uso de frecuencias}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/temporal-de-uso-de-frecuencias-requisitos-2/
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/temporal-de-uso-de-frecuencias-requisitos-2/
+      \endverb
+    \endentry
+    \entry{mdt_sbu_2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=269eb6a88c75073328ae868dd70f8b81}{%
+           family={{Ministerio del Trabajo del Ecuador}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{269eb6a88c75073328ae868dd70f8b81}
+      \strng{fullhash}{269eb6a88c75073328ae868dd70f8b81}
+      \strng{fullhashraw}{269eb6a88c75073328ae868dd70f8b81}
+      \strng{bibnamehash}{269eb6a88c75073328ae868dd70f8b81}
+      \strng{authorbibnamehash}{269eb6a88c75073328ae868dd70f8b81}
+      \strng{authornamehash}{269eb6a88c75073328ae868dd70f8b81}
+      \strng{authorfullhash}{269eb6a88c75073328ae868dd70f8b81}
+      \strng{authorfullhashraw}{269eb6a88c75073328ae868dd70f8b81}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Ministerio del Trabajo}
+      \field{langid}{spanish}
+      \field{month}{12}
+      \field{note}{Expedido el 15 de diciembre de 2025; fija el SBU de 2026 en USD 482}
+      \field{title}{Acuerdo Ministerial MDT-2025-195: fijación del salario básico unificado para el año 2026}
+      \field{year}{2025}
+    \endentry
+    \entry{primicias_sbu_2027}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=0af2f84d524b9aeb031560e0288ea572}{%
+           family={{Primicias}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{0af2f84d524b9aeb031560e0288ea572}
+      \strng{fullhash}{0af2f84d524b9aeb031560e0288ea572}
+      \strng{fullhashraw}{0af2f84d524b9aeb031560e0288ea572}
+      \strng{bibnamehash}{0af2f84d524b9aeb031560e0288ea572}
+      \strng{authorbibnamehash}{0af2f84d524b9aeb031560e0288ea572}
+      \strng{authornamehash}{0af2f84d524b9aeb031560e0288ea572}
+      \strng{authorfullhash}{0af2f84d524b9aeb031560e0288ea572}
+      \strng{authorfullhashraw}{0af2f84d524b9aeb031560e0288ea572}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Primicias}
+      \field{langid}{spanish}
+      \field{month}{11}
+      \field{note}{Sobre el Decreto Ejecutivo n.º 538, de 23 de noviembre de 2026. Accedido: 10 de diciembre de 2026}
+      \field{title}{Salario básico de {USD} 500 en {Ecuador}: ¿qué falta para que entre en vigencia en 2027?}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.primicias.ec/economia/salario-basico-presidente-noboa-consejo-trabajo-salarios-trabajadores-empleadores-137861/
+      \endverb
+      \verb{url}
+      \verb https://www.primicias.ec/economia/salario-basico-presidente-noboa-consejo-trabajo-salarios-trabajadores-empleadores-137861/
+      \endverb
+    \endentry
+    \entry{mic_tasas_2019}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=263d4e0eff228c6777154888c04ff1b0}{%
+           family={{Ministerio del Interior y Comunicaciones de Japón}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{fullhash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{fullhashraw}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{bibnamehash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{authorbibnamehash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{authornamehash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{authorfullhash}{263d4e0eff228c6777154888c04ff1b0}
+      \strng{authorfullhashraw}{263d4e0eff228c6777154888c04ff1b0}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Documento en japonés}
+      \field{langid}{spanish}
+      \field{month}{10}
+      \field{note}{Accedido: 9 de noviembre de 2026}
+      \field{title}{[Tabla de montos de la tasa por uso del espectro, revisión del 1 de octubre de 2019]}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://www.tele.soumu.go.jp/resource/j/fees/sum/money_r0110.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.tele.soumu.go.jp/resource/j/fees/sum/money_r0110.pdf
+      \endverb
+    \endentry
+    \entry{dpl_ley15320}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=9857aaeb659ed632b3d67759fdcaa4ce}{%
+           family={{DPL News}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{9857aaeb659ed632b3d67759fdcaa4ce}
+      \strng{fullhash}{9857aaeb659ed632b3d67759fdcaa4ce}
+      \strng{fullhashraw}{9857aaeb659ed632b3d67759fdcaa4ce}
+      \strng{bibnamehash}{9857aaeb659ed632b3d67759fdcaa4ce}
+      \strng{authorbibnamehash}{9857aaeb659ed632b3d67759fdcaa4ce}
+      \strng{authornamehash}{9857aaeb659ed632b3d67759fdcaa4ce}
+      \strng{authorfullhash}{9857aaeb659ed632b3d67759fdcaa4ce}
+      \strng{authorfullhashraw}{9857aaeb659ed632b3d67759fdcaa4ce}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{note}{Sobre la Ley 15.320/2025, vigente desde el 1 de enero de 2026}
+      \field{title}{Lula sanciona prorrogação de incentivos à {IoT} até 2030}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://dplnews.com/lula-sanciona-prorrogacao-de-incentivos-a-iot-ate-2030/
+      \endverb
+      \verb{url}
+      \verb https://dplnews.com/lula-sanciona-prorrogacao-de-incentivos-a-iot-ate-2030/
+      \endverb
+    \endentry
+    \entry{puntonet_2021}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=3a0703d6df2346a80d9a8b2c08ccbe41}{%
+           family={{Puntonet S.A.}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{3a0703d6df2346a80d9a8b2c08ccbe41}
+      \strng{fullhash}{3a0703d6df2346a80d9a8b2c08ccbe41}
+      \strng{fullhashraw}{3a0703d6df2346a80d9a8b2c08ccbe41}
+      \strng{bibnamehash}{3a0703d6df2346a80d9a8b2c08ccbe41}
+      \strng{authorbibnamehash}{3a0703d6df2346a80d9a8b2c08ccbe41}
+      \strng{authornamehash}{3a0703d6df2346a80d9a8b2c08ccbe41}
+      \strng{authorfullhash}{3a0703d6df2346a80d9a8b2c08ccbe41}
+      \strng{authorfullhashraw}{3a0703d6df2346a80d9a8b2c08ccbe41}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Consulta pública de la ARCOTEL, documento ARCOTEL-DEDA-2021-003222-E}
+      \field{langid}{spanish}
+      \field{month}{2}
+      \field{note}{Presentado el 25 de febrero de 2021. Accedido: 9 de noviembre de 2026}
+      \field{title}{Oficio PUNTONET-2021-RSPT-INF-003: observaciones al proyecto de reglamento de derechos por títulos habilitantes y tarifas por el uso del espectro radioeléctrico}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2021/03/25FEB2021-PUNTONET-S.A.-QUIPUX.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.arcotel.gob.ec/wp-content/uploads/2021/03/25FEB2021-PUNTONET-S.A.-QUIPUX.pdf
+      \endverb
+    \endentry
+    \entry{itu_r_sm2012_7}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=90fac86dd45f9d11068851cbff02d963}{%
+           family={{UIT-R}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Unión Internacional de Telecomunicaciones}%
+      }
+      \list{location}{1}{%
+        {Ginebra}%
+      }
+      \strng{namehash}{90fac86dd45f9d11068851cbff02d963}
+      \strng{fullhash}{90fac86dd45f9d11068851cbff02d963}
+      \strng{fullhashraw}{90fac86dd45f9d11068851cbff02d963}
+      \strng{bibnamehash}{90fac86dd45f9d11068851cbff02d963}
+      \strng{authorbibnamehash}{90fac86dd45f9d11068851cbff02d963}
+      \strng{authornamehash}{90fac86dd45f9d11068851cbff02d963}
+      \strng{authorfullhash}{90fac86dd45f9d11068851cbff02d963}
+      \strng{authorfullhashraw}{90fac86dd45f9d11068851cbff02d963}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{month}{6}
+      \field{number}{UIT-R SM.2012-7}
+      \field{title}{Economic approaches to spectrum management}
+      \field{type}{Informe}
+      \field{urlday}{19}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.itu.int/pub/R-REP-SM.2012
+      \endverb
+      \verb{url}
+      \verb https://www.itu.int/pub/R-REP-SM.2012
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
